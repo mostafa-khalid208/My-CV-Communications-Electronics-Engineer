@@ -80,6 +80,27 @@ function wireHashtagPreview(inputEl, previewEl) {
   update();
 }
 
+function buildFirebaseConfigJsContent(cfg = {}) {
+  const safeCfg = {
+    apiKey: cfg.apiKey || '',
+    authDomain: cfg.authDomain || '',
+    projectId: cfg.projectId || '',
+    storageBucket: cfg.storageBucket || '',
+    messagingSenderId: cfg.messagingSenderId || '',
+    appId: cfg.appId || '',
+    recaptchaSiteKey: cfg.recaptchaSiteKey || ''
+  };
+  return `export const DEFAULT_FIREBASE_CONFIG = ${JSON.stringify(safeCfg, null, 2)};\n\nconst STORAGE_KEY = 'mks_firebase_config_override';\nexport function getFirebaseConfig() {\n  try {\n    const r = localStorage.getItem(STORAGE_KEY);\n    if (r) {\n      const parsed = JSON.parse(r);\n      if (parsed && parsed.apiKey && parsed.projectId) return { ...DEFAULT_FIREBASE_CONFIG, ...parsed };\n    }\n  } catch {}\n  return DEFAULT_FIREBASE_CONFIG;\n}\nexport function isFirebaseConfigured() {\n  const c = getFirebaseConfig();\n  return Boolean(c.apiKey && c.projectId && c.authDomain);\n}\nexport function saveLocalFirebaseConfig(c) {\n  localStorage.setItem(STORAGE_KEY, JSON.stringify(c));\n}\nexport function clearLocalFirebaseConfig() {\n  localStorage.removeItem(STORAGE_KEY);\n}\n`;
+}
+
+function downloadFirebaseConfigFile(cfg) {
+  const blob = new Blob([buildFirebaseConfigJsContent(cfg)], { type: 'application/javascript' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'firebase-config.js';
+  a.click();
+}
+
 function buildFirestoreRulesSnippet(uid = 'YOUR_OWNER_UID') {
   return `rules_version = '2';
 service cloud.firestore {
@@ -336,8 +357,7 @@ function renderAuthAndSetupScreen(container, configured, ar) {
   });
 
   container.querySelector('#download-fb-file')?.addEventListener('click', () => {
-    const nextCfg = {
-      ...DEFAULT_FIREBASE_CONFIG,
+    downloadFirebaseConfigFile({
       apiKey: container.querySelector('#fbc-apiKey').value.trim(),
       authDomain: container.querySelector('#fbc-authDomain').value.trim(),
       projectId: container.querySelector('#fbc-projectId').value.trim(),
@@ -345,13 +365,7 @@ function renderAuthAndSetupScreen(container, configured, ar) {
       messagingSenderId: container.querySelector('#fbc-messagingSenderId').value.trim(),
       appId: container.querySelector('#fbc-appId').value.trim(),
       recaptchaSiteKey: container.querySelector('#fbc-recaptcha').value.trim()
-    };
-    const fileTxt = `export const DEFAULT_FIREBASE_CONFIG = ${JSON.stringify(nextCfg, null, 2)};\n\nconst STORAGE_KEY = 'mks_firebase_config_override';\nexport function getFirebaseConfig() {\n  try { const r = localStorage.getItem(STORAGE_KEY); if (r) return { ...DEFAULT_FIREBASE_CONFIG, ...JSON.parse(r) }; } catch {}\n  return DEFAULT_FIREBASE_CONFIG;\n}\nexport function isFirebaseConfigured() {\n  const c = getFirebaseConfig(); return Boolean(c.apiKey && c.projectId && c.authDomain);\n}\nexport function saveLocalFirebaseConfig(c) { localStorage.setItem(STORAGE_KEY, JSON.stringify(c)); }\nexport function clearLocalFirebaseConfig() { localStorage.removeItem(STORAGE_KEY); }\n`;
-    const blob = new Blob([fileTxt], { type: 'application/javascript' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'firebase-config.js';
-    a.click();
+    });
   });
 
   container.querySelector('#reset-fb-btn')?.addEventListener('click', () => {
@@ -436,6 +450,8 @@ async function renderDashboard(container, owner, ar) {
   };
 
   function drawShell() {
+    const isUsingLocalOnly = !DEFAULT_FIREBASE_CONFIG.apiKey;
+    const activeFbCfg = getFirebaseConfig();
     container.innerHTML = `
       <div class="container page-enter">
         <div class="liquid-glass" style="padding:1.25rem 1.5rem; margin-bottom:1.5rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem;">
@@ -450,6 +466,20 @@ async function renderDashboard(container, owner, ar) {
             <button type="button" class="btn btn-danger btn-sm" id="studio-logout-btn"><i class="fas fa-sign-out-alt"></i> ${ar ? 'خروج' : 'Sign Out'}</button>
           </div>
         </div>
+
+        ${
+          isUsingLocalOnly
+            ? `<div class="liquid-glass" style="padding:1rem 1.25rem; margin-bottom:1.25rem; border-color:var(--accent-gold); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem;">
+                 <div style="flex:1; min-width:min(100%, 260px); font-size:0.86rem; line-height:1.65;">
+                   <strong style="color:var(--accent-gold);"><i class="fas fa-broadcast-tower"></i> ${ar ? 'تنبيه هام لظهور المنشورات لكل الزوار:' : 'Important Notice for Public Visitor Sync:'}</strong>
+                   <span>${ar ? 'بيانات الربط محفوظة حالياً في متصفحك فقط لأن ملف src/firebase-config.js فارغ! لذلك يرى الزوار البيانات الثابتة (406+ مقالات) فقط ولا يرون ما نشرته على Firebase حتى تحمل ملف الإعداد وتضعه مكان src/firebase-config.js.' : 'Firebase config is only saved in your browser localStorage because src/firebase-config.js is blank. Download firebase-config.js and replace src/firebase-config.js so all visitors see your live Firebase posts, coupons & edits.'}</span>
+                 </div>
+                 <button type="button" class="btn btn-gold btn-sm" id="banner-dl-fb-config">
+                   <i class="fas fa-file-download"></i> ${ar ? 'تحميل firebase-config.js للزوار' : 'Download firebase-config.js'}
+                 </button>
+               </div>`
+            : ''
+        }
 
         <div class="studio-tabs" style="margin-bottom:1.5rem;">
           <button type="button" class="filter-pill ${activeTab === 'articles' ? 'active' : ''}" data-stab="articles">
@@ -469,6 +499,16 @@ async function renderDashboard(container, owner, ar) {
         <div id="studio-tab-body"></div>
       </div>
     `;
+
+    container.querySelector('#banner-dl-fb-config')?.addEventListener('click', () => {
+      downloadFirebaseConfigFile(activeFbCfg);
+      showStatusToast({
+        title: ar ? 'تم تحميل firebase-config.js!' : 'Downloaded firebase-config.js!',
+        desc: ar ? 'ضعه داخل مجلد src/ ليرى كل الزوار منشوراتك وكوبوناتك الجديدة مباشرة.' : 'Place it inside src/ so all visitors see live updates.',
+        variant: 'emerald',
+        timeout: 6000
+      });
+    });
 
     container.querySelector('#studio-logout-btn').addEventListener('click', async () => {
       clearInterval(idleInterval);
@@ -1905,10 +1945,25 @@ async function renderDashboard(container, owner, ar) {
               <pre style="padding:0.75rem; border-radius:10px; background:rgba(0,0,0,0.45); overflow-x:auto; font-size:0.75rem; direction:ltr;"><code>${escapeHtml(buildFirestoreRulesSnippet(owner.uid || 'YOUR_OWNER_UID'))}</code></pre>
             </div>
           </details>
-          <button type="button" class="btn btn-danger btn-sm" id="clear-fb-override" style="justify-self:start;">${ar ? 'مسح إعدادات Firebase المحلية' : 'Clear Browser Firebase Override'}</button>
+          <div style="display:flex; flex-wrap:wrap; gap:0.55rem; margin-top:0.25rem;">
+            <button type="button" class="btn btn-gold btn-sm" id="settings-dl-fb-config">
+              <i class="fas fa-file-download"></i> ${ar ? 'تحميل ملف src/firebase-config.js (لتفعيل القراءة للزوار)' : 'Download src/firebase-config.js'}
+            </button>
+            <button type="button" class="btn btn-danger btn-sm" id="clear-fb-override">${ar ? 'مسح إعدادات Firebase المحلية' : 'Clear Browser Firebase Override'}</button>
+          </div>
         </div>
       </div>
     `;
+
+    root.querySelector('#settings-dl-fb-config')?.addEventListener('click', () => {
+      downloadFirebaseConfigFile(fbCfg);
+      showStatusToast({
+        title: ar ? 'تم تحميل firebase-config.js!' : 'Downloaded firebase-config.js!',
+        desc: ar ? 'استبدل به الملف في src/firebase-config.js وارفعه لـ GitHub.' : 'Replace src/firebase-config.js and push.',
+        variant: 'emerald',
+        timeout: 6000
+      });
+    });
 
     root.querySelector('#settings-copy-rules')?.addEventListener('click', async () => {
       await navigator.clipboard?.writeText(buildFirestoreRulesSnippet(owner.uid || 'YOUR_OWNER_UID')).catch(() => {});

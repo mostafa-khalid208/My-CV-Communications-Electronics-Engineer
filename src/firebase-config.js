@@ -10,12 +10,12 @@
  *   via your secret Owner UID (`request.auth.uid`) + Firebase App Check (reCAPTCHA v3).
  */
 export const DEFAULT_FIREBASE_CONFIG = {
-  apiKey: '',
-  authDomain: '',
-  projectId: '',
-  storageBucket: '',
-  messagingSenderId: '',
-  appId: '',
+  apiKey: 'AIzaSyD5tNKsq5408BM66UgKrBq5Ub8n8Yo44iM',
+  authDomain: 'my-portfolio-a9096.firebaseapp.com',
+  projectId: 'my-portfolio-a9096',
+  storageBucket: 'my-portfolio-a9096.firebasestorage.app',
+  messagingSenderId: '982489650932',
+  appId: '1:982489650932:web:9fa625d081428dca1bb0a1',
   recaptchaSiteKey: ''
 };
 
