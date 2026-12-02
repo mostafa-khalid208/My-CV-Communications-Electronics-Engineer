@@ -1,0 +1,40 @@
+name: Sync Static Pages & Sitemap
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/**'
+      - 'build_pages.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-static:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Rebuild Clean Routes & OG Share Pages
+        run: python build_pages.py
+
+      - name: Commit Updated Pages If Changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html about specializations experience education projects skills training courses certificates contact articles teachings studio data/articles-summary.json sitemap.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(ci): auto-sync clean routes, OG pages & sitemap"
+            git push
+          else
+            echo "No static changes to commit."
+          fi

@@ -1,0 +1,40 @@
+{
+  "id": 59,
+  "category": "cyber_security",
+  "image": "https://i.postimg.cc/h43VdfYY/500763220_2594388390892905_4344990806787302178_n.jpg",
+  "link": "#",
+  "date": "2025-02-02",
+  "tags": [
+    "#واتساب",
+    "#اختراق",
+    "#تجسس",
+    "#الأمن",
+    "#بيغاسوس",
+    "#الحرب_السيبرانية",
+    "#التشفير",
+    "#ابل",
+    "#ايفون",
+    "#WhatsApp",
+    "#Hack",
+    "#Espionage",
+    "#Security",
+    "#Pegasus",
+    "#Cyberwarfare",
+    "#Encrypting",
+    "#Apple",
+    "#Iphone",
+    "#IOS"
+  ],
+  "title": {
+    "ar": "احذر! حتى أجهزة Apple مش آمنة زي ما كنت فاكر!",
+    "en": "Warning! Even Apple Devices Aren't as Secure as You Thought!"
+  },
+  "summary": {
+    "ar": "اكتشاف ثغرات أمنية خطيرة (SLAP وFLOP) في معالجات Apple من فئة M وA، تستغل تقنية التنفيذ التوقعي لتسريب بيانات المستخدمين الحساسة مثل الإيميلات والبطاقات البنكية.",
+    "en": "Discovery of critical security vulnerabilities (SLAP and FLOP) in Apple M-Series and A-Series processors, exploiting speculative execution to leak sensitive user data such as emails and bank cards."
+  },
+  "content": {
+    "ar": "<h3>احذر! حتى أجهزة Apple مش آمنة زي ما كنت فاكر!</h3><p>يا ترى عمرك فكرت إن أجهزة Apple القوية ممكن يكون فيها ثغرات تخلي الهاكرز يسرقوا معلوماتك؟ الحقيقة إن ده حصل فعلًا! باحثين في معهد جورجيا التقني وجامعة ألمانية اكتشفوا ثغرتين خطيرتين في معالجات Apple M-Series، واللي ممكن تخلي الهاكرز يوصلوا لبياناتك الحساسة، زي المواقع اللي بتزورها، الإيميلات، وحتى معلومات بطاقتك البنكية!</p><h3>إزاي بيحصل الاختراق ده؟</h3><ul><li>الموضوع كله مرتبط بحاجة اسمها \"التنفيذ التوقعي\" (Speculative Execution) في المعالجات الحديثة، ودي ببساطة طريقة بيستخدمها المعالج عشان يشتغل أسرع، بحيث يتوقع الخطوات الجاية وينفذها قبل ما يتأكد 100% إنها صح.</li><li>المشكلة بقى إن لو التوقع كان غلط، بيحصل تسريب لمعلومات سرية، وده اللي بيستغله الهاكرز!</li></ul><h3>الثغرتين الخطيرتين: SLAP وFLOP</h3><p><b>اولًا SLAP:</b> بتأثر على معالجات M2 وA15 والأحدث، وبتستهدف جزء في المعالج اسمه Load Address Predictor، اللي بيحاول يتوقع مكان البيانات في الذاكرة. لو التوقع كان غلط، الهاكرز ممكن يوصلوا لبيانات زي سجل التصفح والإيميلات من متصفحات زي Safari.</p><p><b>ثانيًا FLOP:</b> بتأثر على معالجات M3 وM4 وA17، وبتستهدف Load Value Predictor، اللي بيحاول يتوقع قيمة البيانات قبل استرجاعها. لو التوقع فشل، ممكن يسمح للهاكرز بتخطي الحماية وسرقة معلومات حساسة زي موقعك الجغرافي، أحداث التقويم، وحتى بيانات بطاقتك البنكية!</p><h3>طب Apple عارفة؟</h3><p>ايوه عارفه بس لسه بتحاول تحل المشكلة! تم ابلاغ Apple بالثغرات دي من مايو وسبتمبر 2024، لكن لسه الشركة بتحاول تدرس تأثيرها وتصلحها. والمشكلة إن دي مش أول مرة يحصل فيها تسريبات خطيرة، ففي نوفمبر 2024، باحثين من جامعة كوريا اكتشفوا هجوم تاني اسمه SysBumps بيكسر نظام أمان في macOS، وكمان هجوم جديد اسمه TagBleed بيستغل أكتر من طريقة لاختراق الحماية.</p><h3>إيه الحل؟ هل أجهزة Apple مش آمنة؟</h3><p>الحقيقة إن مفيش جهاز في العالم آمن 100%! الشركات الكبيرة زي Apple بتحاول دايمًا تحمي مستخدميها، لكن الهاكرز دايمًا بيحاولوا يسبقوا الزمن ويلاقوا ثغرات جديدة. علشان كده لازم دايمًا تحافظ على تحديث جهازك وتكون حذر من المواقع والبرامج اللي بتستخدمها.</p><h3>سلسلة الحماية والخصوصية</h3><p>كنا اتكلنا في موضوع الاختراق ده في سلسة من 3 اجزاء قبل كده:</p><p><a href='https://www.facebook.com/100009653074283/posts/2472261659772246/?app=fbl' target='_blank'>Source 1</a> | <a href='https://www.facebook.com/100009653074283/posts/2472274546437624/?app=fbl' target='_blank'>Source 2</a> | <a href='https://www.facebook.com/100009653074283/posts/2472431889755223/?app=fbl' target='_blank'>Source 3</a></p><p>بوست عن اختراق واتساب:</p><p><a href='https://www.facebook.com/100009653074283/posts/2485100131821732/?app=fbl' target='_blank'>Source 4</a></p><p>📌 لينك بوست الفيس:</p><a href='https://www.facebook.com/share/p/1Bmfwioezf/' target='_blank' rel='noopener noreferrer'>Facebook</a>",
+    "en": "<h3>Warning! Even Apple Devices Aren't as Secure as You Thought!</h3><p>Have you ever thought that Apple's powerful devices could have vulnerabilities allowing hackers to steal your information? It actually happened! Researchers at the Georgia Institute of Technology and a German university discovered two serious vulnerabilities in Apple M-Series processors that could allow hackers to access sensitive data, such as websites you visit, emails, and even bank card information!</p><h3>How does this breach happen?</h3><ul><li>The issue is related to \"Speculative Execution\" in modern processors—a method the processor uses to work faster by predicting and executing upcoming steps before being 100% sure they are correct.</li><li>The problem is that if the prediction is wrong, secret information is leaked, which hackers exploit!</li></ul><h3>The Two Critical Vulnerabilities: SLAP and FLOP</h3><p><b>First, SLAP:</b> Affects M2, A15 processors, and later. It targets the \"Load Address Predictor,\" which tries to predict data locations in memory. If the prediction fails, hackers can access data like browsing history and emails from browsers like Safari.</p><p><b>Second, FLOP:</b> Affects M3, M4, and A17 processors. It targets the \"Load Value Predictor,\" which predicts data values before retrieval. If the prediction fails, it allows hackers to bypass protection and steal sensitive info like geographic location, calendar events, and bank card data!</p><h3>Does Apple know?</h3><p>Yes, Apple was notified of these vulnerabilities between May and September 2024, but the company is still studying their impact and working on fixes. This isn't the first time such leaks have occurred; in November 2024, researchers from Korea University discovered another attack called \"SysBumps\" that breaks macOS security, along with a new attack named \"TagBleed.\"</p><h3>What is the solution? Is Apple unsafe?</h3><p>The truth is, no device in the world is 100% secure! Big companies like Apple constantly try to protect users, but hackers always race against time to find new gaps. Therefore, always keep your device updated and be cautious of the sites and programs you use.</p><h3>Security and Privacy Series</h3><p>We previously discussed this topic in a 3-part series:</p><p><a href='https://www.facebook.com/100009653074283/posts/2472261659772246/?app=fbl' target='_blank'>Source 1</a> | <a href='https://www.facebook.com/100009653074283/posts/2472274546437624/?app=fbl' target='_blank'>Source 2</a> | <a href='https://www.facebook.com/100009653074283/posts/2472431889755223/?app=fbl' target='_blank'>Source 3</a></p><p>Post about WhatsApp hacking:</p><p><a href='https://www.facebook.com/100009653074283/posts/2485100131821732/?app=fbl' target='_blank'>Source 4</a></p><p>📌 Facebook Post Link:</p><a href='https://www.facebook.com/share/p/1Bmfwioezf/' target='_blank' rel='noopener noreferrer'>Facebook</a>"
+  }
+}

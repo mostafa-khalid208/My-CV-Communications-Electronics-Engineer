@@ -1,0 +1,33 @@
+{
+  "id": 45,
+  "category": "telecommunications",
+  "image": "https://i.postimg.cc/KY7FL38h/501748269_2594255180906226_1112769502403695615_n.jpg",
+  "link": "https://www.facebook.com/share/p/186cWyuYtE/",
+  "tags": [
+    "#WiFi",
+    "#RFID",
+    "#Security",
+    "#Privacy",
+    "#Waves",
+    "#Electromagnetism",
+    "#واي_فاي",
+    "#موجات",
+    "#الراديو",
+    "#الأمان",
+    "#الخصوصية",
+    "#كهرومغناطسية"
+  ],
+  "date": "2025-01-08",
+  "title": {
+    "ar": "مراقبة ذكية: كيف يستخدم الواي فاي لرصد الأشخاص وحمايتهم داخل المنازل؟ (الجزء الثاني)",
+    "en": "Smart Monitoring: How Wi-Fi Is Used to Track and Protect People Indoors (Part 2)"
+  },
+  "summary": {
+    "ar": "شرح مبسط لكيفية استخدام إشارات الواي فاي في تتبع حركة الأشخاص داخل المنازل والمباني، مع أمثلة عملية على التطبيقات الأمنية والصحية والمنازل الذكية.",
+    "en": "A simplified explanation of how Wi-Fi signals are used to track people indoors, with practical examples in security, healthcare, and smart homes."
+  },
+  "content": {
+    "ar": "<p>📶 مراقبة ذكية: كيف يستخدم الواي فاي لرصد الأشخاص وحمايتهم داخل المنازل؟ (الجزء الثاني)</p><p>اتكلمنا في البوست الفات (الجزء الأول) عن استخدام تقنية الواي فاي (Wi-Fi) في أغراض منها التجسس، وفي البوست ده هنفهم الموضوع بتفاصيل أكتر.</p><p>كانت البداية لما بدأت تظهر تقنيات جديدة بتعتمد على إشارات الواي فاي، مش بس علشان توصلنا بالإنترنت، لكن كمان علشان تتابع حركة الأشخاص جوه المبنى، سواء كان منزل أو مؤسسة.</p><p>الفكرة ببساطة إن إشارات الواي فاي مش مجرد موجات كهرومغناطسية، لكنها بتتأثر بكل حاجة موجودة في المكان، زي الأشخاص اللي بيتحركوا أو حتى اللي واقفين ثابتين.</p><p>يعني كأن الراوتر بقى ليه عينين بيراقب المكان من خلال الموجات دي.</p><p>*️⃣ إزاي ده بيحصل؟</p><p>الراوتر بيبعت موجات راديو RF في كل الاتجاهات، ولما حد يتحرك أو يقف، الإشارة بتتغير لأن جسم الإنسان بيعمل تشتيت أو انعكاس للموجات.</p><p>النظام بيحلل التغيرات دي ويعرف إن فيه حركة حصلت.</p><p>*️⃣ مش مجرد حركة وبس</p><p>فيه خوارزميات متطورة جدًا بتحلل التغيرات في قوة الإشارة واتجاهها، وده بيساعد النظام يحدد مكان الشخص بدقة، وأحيانًا يحدد عدد الأشخاص الموجودين في الغرفة.</p><p>*️⃣ استخدامات عملية للتقنية</p><ul><li>استخدامها بدل كاميرات المراقبة، خاصة في الإضاءة الضعيفة أو في وجود عوائق.</li><li>مراقبة كبار السن أو المرضى داخل المنازل، مع إرسال تنبيهات في حالات السقوط أو توقف الحركة.</li><li>المنازل الذكية: تشغيل الإضاءة أو التكييف تلقائيًا عند دخول شخص غرفة معينة.</li><li>إرسال تنبيهات في حالة خروج الأطفال من غرفة معينة أو دخولهم أماكن غير مسموح بها.</li><li>تأمين غرف تحتوي على مستندات أو أشياء مهمة.</li></ul><p>*️⃣ هل في مشاكل؟</p><p>رغم إن كل اللي فات مفيد جدًا، إلا إن فيه مخاوف ومشاكل حقيقية، وده اللي هنتكلم عنه في الجزء الثالث والأخير.</p><p>📌 فيديوهات توضيحية</p><ul><li><a href='https://youtu.be/UyeUwYSVTS4?feature=shared' target='_blank' rel='noopener noreferrer'>Video 1</a></li><li><a href='https://youtu.be/F3ZPFE4zHfk?feature=shared' target='_blank' rel='noopener noreferrer'>Video 2</a></li></ul>",
+    "en": "<p>📶 Smart Monitoring: How Wi-Fi Is Used to Track and Protect People Indoors (Part 2)</p><p>In the previous post (Part 1), we discussed how Wi-Fi technology can be used for purposes such as surveillance. In this part, we explore the details further.</p><p>New technologies have emerged that rely on Wi-Fi signals not only to provide internet access but also to monitor people's movements inside buildings.</p><p>Wi-Fi signals are affected by everything in the environment, including people moving or standing still, as the human body reflects and scatters radio waves.</p><p>Advanced algorithms analyze these signal changes to detect movement, determine precise locations, and even estimate the number of people in a room.</p><p>*️⃣ Practical applications</p><ul><li>An alternative to security cameras, especially in low-light conditions or obstructed views.</li><li>Monitoring elderly people or patients at home and sending alerts in case of falls or inactivity.</li><li>Smart homes that automatically control lighting and air conditioning based on room occupancy.</li><li>Child monitoring and restricted-area alerts.</li><li>Securing rooms containing sensitive documents or valuables.</li></ul><p>*️⃣ Challenges remain, which will be discussed in the third and final part.</p><p>📌 Explanatory videos</p><ul><li><a href='https://youtu.be/UyeUwYSVTS4?feature=shared' target='_blank' rel='noopener noreferrer'>Video 1</a></li><li><a href='https://youtu.be/F3ZPFE4zHfk?feature=shared' target='_blank' rel='noopener noreferrer'>Video 2</a></li></ul>"
+  }
+}

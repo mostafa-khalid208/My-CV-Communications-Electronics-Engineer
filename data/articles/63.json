@@ -1,0 +1,44 @@
+{
+  "id": 63,
+  "category": "cyber_security",
+  "image": "https://i.postimg.cc/W4dGZQkB/500765624_2594396447558766_2461657709328980997_n.jpg",
+  "link": "#",
+  "date": "2025-02-07",
+  "tags": [
+    "#واتساب",
+    "#اختراق",
+    "#تجسس",
+    "#الأمن",
+    "#بيغاسوس",
+    "#الحرب_السيبرانية",
+    "#التشفير",
+    "#ابل",
+    "#ايفون",
+    "#ابل_ستور",
+    "#اب_ستور",
+    "#WhatsApp",
+    "#Hack",
+    "#Espionage",
+    "#Security",
+    "#Pegasus",
+    "#Cyberwarfare",
+    "#Encrypting",
+    "#Apple",
+    "#Iphone",
+    "#IOS",
+    "#AppleStore",
+    "#AppStore"
+  ],
+  "title": {
+    "ar": "احذر! حتى أجهزة Apple مش آمنة زي ما كنت فاكر! (الجزء الثاني)",
+    "en": "Warning! Even Apple Devices Aren't as Secure as You Thought! (Part 2)"
+  },
+  "summary": {
+    "ar": "يتناول المقال ثغرة تطبيقات آبل التي تتجسس على المستخدمين عبر قراءة النصوص من الصور، مع ذكر أسماء بعض التطبيقات المكتشفة وطرق الحماية منها.",
+    "en": "The article discusses Apple apps that spy on users by reading text from images, listing discovered apps and ways to protect against them."
+  },
+  "content": {
+    "ar": "<h3>احذر! حتى أجهزة Apple مش آمنة زي ما كنت فاكر! (الجزء الثاني)</h3><h3>خدعة التطبيقات الآمنة في أبل!</h3><p>فيه فكرة عند ناس كتير إن تطبيقات أبل آمنة 100% ومافيهاش مشاكل! لكن الحقيقة غير كده تمامًا! شركة كبيرة في مجال الأمان اسمها \"Kaspersky\" اكتشفت إن فيه تطبيقات على متجر أبل فيها برامج شريرة بتتجسس على الناس!</p><h3>إزاي بيتم التجسس؟</h3><p>- تخيل إنك بتفتح تطبيق دردشة أو طلب أكل، وفجأة التطبيق يطلب منك إذن لمعرض الصور !<br>- طبيعي ممكن تفكر إنه طلب عادي، لكن الحقيقة إن التطبيقات دي بتستخدم تقنية ذكية تقرأ النصوص اللي في الصور<br>- ولو عندك كلمات سر أو أكواد سرية في الصور، التطبيق بيبعتها للهاكرز !</p><h3>تطبيقات طلعت خطيرة!</h3><p>دي بعض التطبيقات اللي تم اكتشاف إنها بتتجسس:<br>WeTink – تطبيق دردشة ذكي<br>AnyGPT – تطبيق ذكاء اصطناعي<br>ComeCome – تطبيق توصيل طعام<br>والأغرب إن أبل وجوجل لحد دلوقتي ما قالوش حاجة عن الموضوع!</p><h3>طب إزاي تحمي نفسك؟</h3><p>لازم تكون حذر وتحمي بياناتك، ودي شوية خطوات تساعدك:<br>احذف التطبيقات المشبوهة – لو عندك أي من التطبيقات دي أو أي تطبيق غريب، امسحه فورًا! <br>حدّث جهازك والتطبيقات – لازم دايمًا يكون نظامك محدث علشان تأخذ أحدث الحمايات ضد الفيروسات <br>راجع الأذونات – قبل ما تعطي أي تطبيق إذن للوصول للصور أو أي بيانات، فكر: \"ليه التطبيق محتاج ده؟\" <br>استخدم تطبيقات أمان موثوقة – فيه برامج تحمي جهازك من الفيروسات والاختراق، زي برامج مكافحة الفيروسات <br>راقب حساباتك المالية – لو حسيت بأي نشاط غريب في حساباتك، بلغ البنك فورًا!</p><h3>الخلاصة</h3><p>مش أي تطبيق على أبل ستور آمن! لازم تكون دايمًا ذكي وحذر وتحافظ على معلوماتك.</p><p>الجزء الأول:<br><a href='https://www.facebook.com/100009653074283/posts/2485374905127588/?app=fbl' target='_blank'>Source 1</a></p><p>📌 لينك بوست الفيس:</p><a href='https://www.facebook.com/share/p/1H8AuRLzxH/' target='_blank' rel='noopener noreferrer'>Facebook</a>",
+    "en": "<h3>Warning! Even Apple Devices Aren't as Secure as You Thought! (Part 2)</h3><h3>Safe Apps Trick in Apple!</h3><p>Many have an idea that Apple apps are 100% secure with no problems! But the truth is totally different! A large security company called \"Kaspersky\" discovered apps on the Apple store with malicious programs spying on people!</p><h3>How is spying done?</h3><p>- Imagine opening a chat or food delivery app, and suddenly the app asks for photo gallery permission!<br>- Naturally, you might think it's a normal request, but the truth is these apps use smart technology reading texts in images<br>- If you have passwords or secret codes in the images, the app sends them to hackers!</p><h3>Apps turned out to be dangerous!</h3><p>These are some apps discovered to be spying:<br>WeTink – a smart chat app<br>AnyGPT – an AI app<br>ComeCome – a food delivery app<br>The strangest thing is Apple and Google until now haven't said anything about the matter!</p><h3>So how to protect yourself?</h3><p>You must be cautious and protect your data, and these are some steps to help you:<br>Delete suspicious apps – if you have any of these apps or any strange app, delete it immediately!<br>Update your device and apps – your system must always be updated to get the latest antivirus protections<br>Review permissions – before giving any app permission to access photos or any data, think: \"Why does the app need this?\"<br>Use trusted security apps – there are programs protecting your device from viruses and hacking, like antivirus programs<br>Monitor your financial accounts – if you feel any strange activity in your accounts, report to the bank immediately!</p><h3>Conclusion</h3><p>Not any app on the Apple Store is safe! You must always be smart and cautious and keep your information.</p><p>Part 1:<br><a href='https://www.facebook.com/100009653074283/posts/2485374905127588/?app=fbl' target='_blank'>Source 1</a></p><p>📌 Facebook Post Link:</p><a href='https://www.facebook.com/share/p/1H8AuRLzxH/' target='_blank' rel='noopener noreferrer'>Facebook</a>"
+  }
+}

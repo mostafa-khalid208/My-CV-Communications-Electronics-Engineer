@@ -1,0 +1,343 @@
+/* ==========================================================================
+   Liquid Glass Surface & Specular Refraction Engine
+   ========================================================================== */
+
+/* Ambient Background Aurora & Canvas Layer */
+.ambient-stage {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--bg-base);
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(85px);
+  opacity: 0.85;
+  will-change: transform;
+  animation: orbFloat 18s ease-in-out infinite alternate;
+}
+
+.ambient-orb-gold {
+  width: min(55vw, 620px);
+  height: min(55vw, 620px);
+  top: -12%;
+  inset-inline-start: -8%;
+  background: radial-gradient(circle, var(--bg-aurora-gold) 0%, transparent 70%);
+}
+
+.ambient-orb-cyan {
+  width: min(50vw, 560px);
+  height: min(50vw, 560px);
+  top: 28%;
+  inset-inline-end: -10%;
+  background: radial-gradient(circle, var(--bg-aurora-cyan) 0%, transparent 70%);
+  animation-delay: -6s;
+}
+
+.ambient-orb-indigo {
+  width: min(46vw, 520px);
+  height: min(46vw, 520px);
+  bottom: -14%;
+  inset-inline-start: 28%;
+  background: radial-gradient(circle, var(--bg-aurora-indigo) 0%, transparent 70%);
+  animation-delay: -11s;
+}
+
+#ambient-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Primary Liquid Glass Card */
+.liquid-glass {
+  position: relative;
+  background: var(--lg-bg);
+  backdrop-filter: blur(32px) saturate(220%) contrast(1.03) brightness(1.06);
+  -webkit-backdrop-filter: blur(32px) saturate(220%) contrast(1.03) brightness(1.06);
+  border: 1px solid var(--lg-border);
+  border-radius: var(--radius-lg);
+  box-shadow:
+    inset 0 1.25px 0.75px var(--lg-specular-top),
+    inset 1px 0 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 1px var(--lg-specular-bottom),
+    var(--lg-shadow);
+  overflow: hidden;
+  transition:
+    transform var(--t-base) var(--ease-spring),
+    box-shadow var(--t-base) var(--ease-liquid),
+    border-color var(--t-base) var(--ease-liquid),
+    background var(--t-base) var(--ease-liquid);
+}
+
+/* Pointer-Tracking Specular Glint */
+.liquid-glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 20%),
+    rgba(255, 255, 255, 0.14),
+    rgba(212, 175, 55, 0.06) 35%,
+    transparent 70%
+  );
+  transition: opacity 0.35s ease;
+  z-index: 0;
+}
+
+.liquid-glass:hover::after {
+  opacity: 1;
+}
+
+/* Crystal Sweep Reflection */
+.liquid-glass::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.11),
+    rgba(212, 175, 55, 0.09),
+    transparent
+  );
+  transform: skewX(-22deg);
+  transition: left 0.9s var(--ease-liquid);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.liquid-glass:hover::before {
+  left: 225%;
+}
+
+.liquid-glass > * {
+  position: relative;
+  z-index: 2;
+}
+
+.liquid-glass-interactive:hover {
+  transform: translateY(-4px);
+  border-color: var(--lg-border-gold);
+  box-shadow:
+    inset 0 1px 1px var(--lg-specular-top),
+    inset 0 -1px 1px var(--lg-specular-bottom),
+    var(--lg-shadow-hover);
+}
+
+/* Liquid Pill (Nav, Badges, Floating Capsules) */
+.liquid-pill {
+  background: var(--lg-nav-bg);
+  backdrop-filter: blur(28px) saturate(210%);
+  -webkit-backdrop-filter: blur(28px) saturate(210%);
+  border: 1px solid var(--lg-border);
+  border-radius: var(--radius-pill);
+  box-shadow:
+    inset 0 1px 0.75px var(--lg-specular-top),
+    inset 0 -1px 0.5px var(--lg-specular-bottom),
+    0 12px 35px -8px rgba(0, 0, 0, 0.35);
+}
+
+/* Tactile Liquid Glass Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.72rem 1.4rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+  touch-action: manipulation;
+  transition: transform var(--t-fast) var(--ease-spring), box-shadow var(--t-base) var(--ease-liquid), background var(--t-base) ease, border-color var(--t-fast) ease, color var(--t-fast) ease;
+}
+
+.btn:active {
+  transform: scale(0.965);
+}
+
+.btn-gold {
+  background: var(--grad-gold);
+  color: #07090f;
+  font-weight: 700;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 8px 24px var(--glow-gold);
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 12px 30px var(--glow-gold);
+}
+
+.btn-cyan {
+  background: var(--grad-cyan);
+  color: #04101e;
+  font-weight: 700;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 8px 22px var(--glow-cyan);
+}
+
+.btn-cyan:hover {
+  transform: translateY(-2px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 12px 28px var(--glow-cyan);
+}
+
+.btn-glass {
+  background: var(--lg-pill-bg);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border-color: var(--lg-border-gold);
+  color: var(--text-main);
+  box-shadow: inset 0 1px 0 var(--lg-specular-top);
+}
+
+.btn-glass:hover {
+  background: var(--lg-bg-hover);
+  border-color: var(--accent-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px var(--glow-gold);
+}
+
+.btn-danger {
+  background: rgba(244, 63, 94, 0.14);
+  border-color: rgba(244, 63, 94, 0.4);
+  color: #fb7185;
+}
+
+.btn-danger:hover {
+  background: rgba(244, 63, 94, 0.25);
+  border-color: #f43f5e;
+}
+
+.btn-sm {
+  padding: 0.48rem 1rem;
+  font-size: 0.82rem;
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 2.4rem;
+  height: 2.4rem;
+  padding: 0 0.6rem;
+  border-radius: var(--radius-pill);
+  background: var(--lg-pill-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--lg-border);
+  color: var(--text-main);
+  cursor: pointer;
+  text-decoration: none;
+  touch-action: manipulation;
+  box-shadow: inset 0 1px 0 var(--lg-specular-top);
+  transition: transform var(--t-fast) var(--ease-spring), border-color var(--t-fast) ease, background var(--t-fast) ease, color var(--t-fast) ease;
+}
+
+.btn-icon:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+  transform: translateY(-1px);
+}
+
+.btn-icon:active {
+  transform: scale(0.95);
+}
+
+/* Badges & Tags */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.82rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--lg-pill-bg);
+  border: 1px solid var(--lg-border);
+  color: var(--text-secondary);
+}
+
+.chip-gold {
+  border-color: var(--lg-border-gold);
+  color: var(--accent-gold);
+  background: rgba(212, 175, 55, 0.1);
+}
+
+.chip-cyan {
+  border-color: var(--lg-border-cyan);
+  color: var(--accent-cyan-soft);
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.chip-emerald {
+  border-color: rgba(16, 185, 129, 0.35);
+  color: var(--accent-emerald);
+  background: rgba(16, 185, 129, 0.12);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 10px var(--accent-emerald);
+  animation: pulseDot 2s ease-in-out infinite;
+}
+
+/* Luxury Text Gradients */
+.text-gradient-gold {
+  background: var(--grad-gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-royal {
+  background: var(--grad-royal);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Liquid Glass Form Inputs */
+.lg-input, .lg-textarea, .lg-select {
+  width: 100%;
+  padding: 0.78rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--lg-input-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--lg-border);
+  color: var(--text-main);
+  font-size: 0.94rem;
+  transition: border-color var(--t-fast) ease, box-shadow var(--t-fast) ease;
+}
+
+.lg-input:focus, .lg-textarea:focus, .lg-select:focus {
+  outline: none;
+  border-color: var(--accent-cyan-soft);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+}
+
+.lg-select option {
+  background: var(--bg-elevated);
+  color: var(--text-main);
+}

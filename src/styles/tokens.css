@@ -1,0 +1,205 @@
+/* ==========================================================================
+   MKS.Tech Royal Liquid Glass Design Tokens
+   Palette: 24K Imperial Gold (#d4af37) + Cybernetic Cyan (#00f0ff / #38bdf8)
+   Themes: Obsidian Dark (Default) & Imperial Pearl Light
+   ========================================================================== */
+
+:root {
+  /* Safe Area Insets (Android 15-17 Edge-to-Edge & iOS Dynamic Island) */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* Typography */
+  --font-en: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-ar: 'Cairo', 'Amiri', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Cinzel', 'Playfair Display', serif;
+  --font-brand: 'Cinzel Decorative', 'Cinzel', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-liquid: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 0.18s;
+  --t-base: 0.3s;
+  --t-slow: 0.55s;
+
+  /* Dark Theme (Default) - Deep Obsidian + 24K Gold + Cyber Cyan */
+  --bg-base: #05070d;
+  --bg-elevated: #0a0f1c;
+  --bg-surface: rgba(12, 18, 34, 0.56);
+  --bg-surface-strong: rgba(10, 15, 29, 0.82);
+
+  --bg-aurora-gold: rgba(212, 175, 55, 0.24);
+  --bg-aurora-cyan: rgba(0, 240, 255, 0.20);
+  --bg-aurora-indigo: rgba(99, 102, 241, 0.16);
+
+  --text-main: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --accent-gold: #d4af37;
+  --accent-gold-bright: #fef08a;
+  --accent-gold-deep: #aa7c11;
+  --accent-cyan: #00f0ff;
+  --accent-cyan-soft: #38bdf8;
+  --accent-emerald: #10b981;
+  --accent-rose: #f43f5e;
+  --accent-amber: #fbbf24;
+
+  --grad-gold: linear-gradient(135deg, #fef9c3 0%, #d4af37 48%, #a16207 100%);
+  --grad-royal: linear-gradient(135deg, #d4af37 0%, #38bdf8 100%);
+  --grad-cyan: linear-gradient(135deg, #00f0ff 0%, #38bdf8 55%, #818cf8 100%);
+
+  /* Liquid Glass Material Tokens (Dark) - True Translucent Optical Crystal */
+  --lg-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.085) 0%, rgba(255, 255, 255, 0.022) 52%, rgba(56, 189, 248, 0.042) 100%);
+  --lg-bg-hover: linear-gradient(135deg, rgba(255, 255, 255, 0.135) 0%, rgba(255, 255, 255, 0.036) 52%, rgba(212, 175, 55, 0.075) 100%);
+  --lg-border: rgba(255, 255, 255, 0.20);
+  --lg-border-gold: rgba(212, 175, 55, 0.36);
+  --lg-border-cyan: rgba(56, 189, 248, 0.38);
+  --lg-specular-top: rgba(255, 255, 255, 0.50);
+  --lg-specular-bottom: rgba(56, 189, 248, 0.22);
+  --lg-shadow: 0 22px 50px -12px rgba(0, 0, 0, 0.55), 0 0 30px rgba(212, 175, 55, 0.09);
+  --lg-shadow-hover: 0 28px 60px -12px rgba(0, 0, 0, 0.68), 0 0 38px rgba(56, 189, 248, 0.22);
+  --lg-nav-bg: rgba(9, 14, 28, 0.44);
+  --lg-modal-backdrop: rgba(2, 5, 14, 0.72);
+  --lg-pill-bg: rgba(255, 255, 255, 0.055);
+  --lg-input-bg: rgba(8, 13, 26, 0.42);
+
+  --glow-gold: rgba(212, 175, 55, 0.35);
+  --glow-cyan: rgba(0, 240, 255, 0.30);
+}
+
+/* Imperial Pearl Light Mode */
+[data-theme="light"] {
+  --bg-base: #f4f7fb;
+  --bg-elevated: #ffffff;
+  --bg-surface: rgba(255, 255, 255, 0.62);
+  --bg-surface-strong: rgba(255, 255, 255, 0.88);
+
+  --bg-aurora-gold: rgba(212, 175, 55, 0.16);
+  --bg-aurora-cyan: rgba(2, 132, 199, 0.13);
+  --bg-aurora-indigo: rgba(99, 102, 241, 0.08);
+
+  --text-main: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --accent-gold: #b8860b;
+  --accent-gold-bright: #d4af37;
+  --accent-gold-deep: #855805;
+  --accent-cyan: #0284c7;
+  --accent-cyan-soft: #0ea5e9;
+  --accent-emerald: #059669;
+  --accent-rose: #e11d48;
+  --accent-amber: #d97706;
+
+  --grad-gold: linear-gradient(135deg, #d4af37 0%, #b8860b 65%, #785004 100%);
+  --grad-royal: linear-gradient(135deg, #b8860b 0%, #0284c7 100%);
+  --grad-cyan: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+
+  /* Liquid Glass Material Tokens (Light) - Luminous Crystal */
+  --lg-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.58) 0%, rgba(255, 255, 255, 0.26) 60%, rgba(212, 175, 55, 0.08) 100%);
+  --lg-bg-hover: linear-gradient(135deg, rgba(255, 255, 255, 0.76) 0%, rgba(255, 255, 255, 0.42) 60%, rgba(2, 132, 199, 0.10) 100%);
+  --lg-border: rgba(255, 255, 255, 0.88);
+  --lg-border-gold: rgba(184, 134, 11, 0.30);
+  --lg-border-cyan: rgba(2, 132, 199, 0.30);
+  --lg-specular-top: rgba(255, 255, 255, 0.98);
+  --lg-specular-bottom: rgba(2, 132, 199, 0.16);
+  --lg-shadow: 0 18px 42px -12px rgba(15, 23, 42, 0.11), 0 4px 12px rgba(15, 23, 42, 0.04);
+  --lg-shadow-hover: 0 24px 52px -12px rgba(15, 23, 42, 0.16), 0 0 26px rgba(184, 134, 11, 0.16);
+  --lg-nav-bg: rgba(255, 255, 255, 0.50);
+  --lg-modal-backdrop: rgba(15, 23, 42, 0.48);
+  --lg-pill-bg: rgba(255, 255, 255, 0.36);
+  --lg-input-bg: rgba(255, 255, 255, 0.56);
+
+  --glow-gold: rgba(184, 134, 11, 0.24);
+  --glow-cyan: rgba(2, 132, 199, 0.22);
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--bg-base);
+}
+
+body {
+  min-height: 100dvh;
+  background-color: var(--bg-base);
+  color: var(--text-main);
+  font-family: var(--font-en);
+  line-height: 1.65;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color var(--t-base) var(--ease-liquid), color var(--t-base) var(--ease-liquid);
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-ar);
+  line-height: 1.8;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* Public Content Privacy: Prevent accidental text selection & long-press copy outside forms/Studio */
+body:not(.mks-studio-mode) {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+body:not(.mks-studio-mode) input,
+body:not(.mks-studio-mode) textarea,
+body:not(.mks-studio-mode) select,
+body:not(.mks-studio-mode) [contenteditable="true"] {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}

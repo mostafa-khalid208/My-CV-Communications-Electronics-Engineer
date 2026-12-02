@@ -1,0 +1,25 @@
+{
+  "id": 17,
+  "category": "astronomy_space",
+  "image": "https://images.unsplash.com/photo-1753109910060-ba1fa8fbd094?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "link": "#",
+  "tags": [
+    "#Moon",
+    "#Rotation",
+    "#TidalLocking",
+    "#Astronomy"
+  ],
+  "date": "2023-02-04",
+  "title": {
+    "en": "The Moon's One Face: Why We Only See One Side",
+    "ar": "الوجه الواحد للقمر: لماذا نرى جانبًا واحدًا فقط"
+  },
+  "summary": {
+    "en": "Explaining why the Moon always shows the same face to the Earth due to synchronous rotation.",
+    "ar": "شرح سبب رؤية جانب واحد للقمر دائمًا من الأرض بسبب الدوران المتزامن."
+  },
+  "content": {
+    "en": "<p>Some people think the Moon is fixed and does not rotate like the Earth. This is because we always see the same face of the Moon and never see the other side in the sky.</p><p>The reason is that the Moon's rotation around its axis is synchronized with its orbit around the Earth, so only one side is visible to us.</p><p>🎬 Watch the video for a clearer explanation:</p><ul><li>🔗 <a href='https://www.facebook.com/watch/?ref=saved&v=919674849209093'>Facebook Video Link</a></li><li><iframe src='https://www.facebook.com/plugins/video.php?height=317&href=https%3A%2F%2Fwww.facebook.com%2FMostafa.Khalid208%2Fvideos%2F919674849209093%2F&show_text=false&width=560&t=0' width='560' height='317' style='border:none;overflow:hidden' scrolling='no' frameborder='0' allowfullscreen='true' allow='autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share'></iframe></li></ul>",
+    "ar": "<p>يعتقد بعض الناس أن القمر ثابت ولا يدور حول محوره مثل الأرض، لأننا نرى دائمًا نفس وجه القمر ولا نرى الجانب الآخر أبدًا في السماء.</p><p>السبب هو أن دوران القمر حول محوره متزامن مع دورانه حول الأرض، لذا يظهر لنا جانب واحد فقط.</p><p>🎬 شاهد الفيديو لتوضيح أكثر:</p><ul><li>🔗 <a href='https://www.facebook.com/watch/?ref=saved&v=919674849209093'>رابط الفيديو على فيسبوك</a></li><li><iframe src='https://www.facebook.com/plugins/video.php?height=317&href=https%3A%2F%2Fwww.facebook.com%2FMostafa.Khalid208%2Fvideos%2F919674849209093%2F&show_text=false&width=560&t=0' width='560' height='317' style='border:none;overflow:hidden' scrolling='no' frameborder='0' allowfullscreen='true' allow='autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share'></iframe></li></ul>"
+  }
+}

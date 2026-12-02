@@ -1,0 +1,26 @@
+{
+  "id": 20,
+  "category": "astronomy_space",
+  "image": "https://i.postimg.cc/Qt1P2Q1x/483509439_2521103714888040_2533326449157257415_n.jpg",
+  "link": "#",
+  "tags": [
+    "#RichterScale",
+    "#Earthquake",
+    "#Seismology",
+    "#Geology",
+    "#NaturalDisasters"
+  ],
+  "date": "2023-02-07",
+  "title": {
+    "en": "Richter Scale 🌡️",
+    "ar": "مقياس ريختر 🌡️"
+  },
+  "summary": {
+    "en": "The Richter scale is one of the most accurate and widely used earthquake measurement scales, quantifying energy released at the earthquake's focus using a logarithmic system.",
+    "ar": "يعتبر مقياس ريختر أحد أدق مقاييس الزلازل وأكثرها انتشارًا، ويعتمد على النظام اللوغاريتمي لتحديد كمية الطاقة المنبعثة من مركز الزلزال."
+  },
+  "content": {
+    "en": "<p>The Richter scale is a logarithmic scale used to measure the magnitude of earthquakes. It quantifies the energy released at the earthquake's epicenter rather than the resulting damage.</p><p>Named after American scientist Charles Francis Richter (1900-1985), who developed it in 1935 and later refined it, the scale measures magnitude numerically, with each whole number increase representing a tenfold increase in amplitude of the seismic waves.</p><p>For example, an earthquake measuring 3 on the Richter scale releases 10 times more energy than one measuring 2. The recent earthquake between Turkey and Syria was 7.8, while the 1992 earthquake measured 5.8. Though the difference appears to be two units, the 2026 earthquake released 100 times more energy.</p><p>🔴 Hashtags:</p><p>#Earthquake #Seismology #Volcanoes #ClimateChange #Climate #Syria #Lebanon #TodayEarthquake</p>",
+    "ar": "<p>يعتبر مقياس ريختر أحد أدق مقاييس الزلازل في العالم وأكثرها كفاءة وانتشاراً. يعتمد على نظام رقمي لوغاريتمي لتحديد قوة الزلازل من حيث الطاقة المنبعثة من مركز الزلزال.</p><p>ينسب مقياس ريختر إلى العالم الأميركي تشارليز فرانسيس ريختر (1900-1985) الذي اخترعه عام 1935 وطوره لاحقًا. يعتمد على الجانب الكمي وعلى مقدار الطاقة المنبعثة من بؤرة الزلزال، وليس على الآثار الناتجة.</p><p>تمثل الدرجة في مقياس ريختر زيادة عشرة أضعاف لكل وحدة كاملة. على سبيل المثال، لو زلزالين أحدهما 3 درجات والآخر 2 درجات، فالزلزال الأول أقوى من الثاني بمقدار 10 مرات. الزلزال الأخير الذي حصل بين تركيا وسوريا كان 7.8 على مقياس ريختر، بينما زلزال 1992 كان 5.8، أي أن الزلزال الأخير أقوى بـ100 مرة.</p><p>🔴 هاشتاجات:</p><p>#زلزال #زلازل #براكين #تغير_المناخ #المناخ #سوريا #لبنان #زلزال_اليوم</p>"
+  }
+}

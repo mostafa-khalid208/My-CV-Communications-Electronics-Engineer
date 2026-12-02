@@ -1,0 +1,33 @@
+{
+  "id": 46,
+  "category": "telecommunications",
+  "image": "https://i.postimg.cc/HL0H58km/501797315_2594255184239559_917853831947750186_n.jpg",
+  "link": "https://www.facebook.com/share/p/1BRRTbE9Kd/",
+  "tags": [
+    "#WiFi",
+    "#RFID",
+    "#Security",
+    "#Privacy",
+    "#Waves",
+    "#Electromagnetism",
+    "#واي_فاي",
+    "#موجات",
+    "#الراديو",
+    "#الأمان",
+    "#الخصوصية",
+    "#كهرومغناطسية"
+  ],
+  "date": "2025-01-09",
+  "title": {
+    "ar": "الواي فاي (Wi-Fi): أداة سرية لمراقبة حركات الأشخاص داخل الأماكن المغلقة (الجزء الثالث والأخير)",
+    "en": "Wi-Fi: A Hidden Tool for Monitoring Human Movement Indoors (Part 3 – Final)"
+  },
+  "summary": {
+    "ar": "مناقشة المخاطر والتحديات المرتبطة باستخدام إشارات الواي فاي في تتبع الأفراد، مع استعراض أبحاث علمية حديثة وتوقعات انتشار التقنية مستقبلًا.",
+    "en": "A discussion of the risks and challenges of using Wi-Fi signals for human tracking, along with recent scientific research and future adoption expectations."
+  },
+  "content": {
+    "ar": "<p>📶 الواي فاي (Wi-Fi): أداة سرية لمراقبة حركات الأشخاص داخل الأماكن المغلقة (الجزء الثالث والأخير)</p><p>*️⃣ كل اللي اتقال في الجزء الأول والتاني لحد دلوقتي يبدو مفيد جدًا، لكن أكيد في مشاكل وتحديات مهمة.</p><p><strong>الخصوصية</strong></p><p>السؤال الأهم: هل التقنية دي آمنة؟ وهل ممكن تتحول لأداة تجسس؟ الإجابة بتعتمد على طريقة الاستخدام. استخدام التقنية بدون إذن أو ضوابط قانونية واضحة يُعد انتهاك صريح للخصوصية، وده يستلزم قوانين صارمة تنظم استخدامها.</p><p>الخطر الأكبر كمان لو الشركة المصنعة نفسها ليها أهداف غير معلنة أو سمحت لطرف غير مصرح له بالوصول للبيانات بحجة \"الحماية\".</p><p><strong>الدقة والقيود التقنية</strong></p><p>زي أي نظام جديد، التقنية مش مثالية 100%. دقة النتائج ممكن تتأثر بعوامل زي حجم الغرف، عدد الأشخاص، أو وجود أثاث كبير يؤثر على انتشار الإشارات.</p><p><strong>هل هتنتشر قريب؟</strong></p><p>في السنوات الأخيرة، جامعات ومؤسسات علمية كبيرة بدأت أبحاث متقدمة في المجال:</p><ul><li><strong>جامعة كارنيغي ميلون:</strong> تطوير تقنيات بتستخدم إشارات الواي فاي لرسم حركة الأشخاص بشكل ثلاثي الأبعاد بدون كاميرات.</li><li><strong>MIT:</strong> استخدام إشارات الهواتف المحمولة لرصد حركة الأشخاص خلف الجدران، ودي خطوة كبيرة في مجال الاستشعار عبر الحواجز.</li></ul><p><strong>الخلاصة</strong></p><p>التقنيات دي مرشحة تغير شكل الأمن، الرعاية الصحية، والمنازل الذكية، لكنها في نفس الوقت سلاح ذو حدين. الانتشار لازم يكون مصحوب بقوانين صارمة، ووعي مجتمعي، وعقوبات رادعة لمنع إساءة الاستخدام أو التجسس غير القانوني.</p><p>📌 أبحاث علمية</p><ul><li><a href='https://scholar.google.com/scholar?hl=ar&as_sdt=0%2C5&q=Wi-Fi+sensing+for+indoor+localization' target='_blank' rel='noopener noreferrer'>Google Scholar – Wi-Fi Sensing</a></li><li><a href='https://www.mdpi.com/1424-8220/21/11/3797' target='_blank' rel='noopener noreferrer'>MDPI Sensors Journal</a></li></ul>",
+    "en": "<p>📶 Wi-Fi: A Hidden Tool for Monitoring Human Movement Indoors (Part 3 – Final)</p><p>While the previous parts highlighted powerful benefits, this final section focuses on challenges and concerns.</p><p><strong>Privacy</strong></p><p>The biggest concern is privacy. If such technology is used without consent or regulation, it can easily become a surveillance tool. Strict laws are required to regulate its usage.</p><p><strong>Accuracy Limitations</strong></p><p>Like any emerging technology, Wi-Fi sensing is not 100% accurate. Factors such as room size, number of people, and large objects can affect signal analysis.</p><p><strong>Future Adoption</strong></p><p>Leading institutions like Carnegie Mellon University and MIT are actively researching Wi-Fi and RF-based sensing, including 3D human motion tracking and through-wall detection.</p><p><strong>Conclusion</strong></p><p>Wi-Fi sensing has the potential to revolutionize security, healthcare, and smart homes. However, without strong regulations and ethical boundaries, it also poses serious privacy risks.</p>"
+  }
+}

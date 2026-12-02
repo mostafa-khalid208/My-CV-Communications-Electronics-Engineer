@@ -1,0 +1,124 @@
+/* ==========================================================================
+   Liquid Motion, Scroll Reveals, 3D Tilt & GPU-Accelerated Animations
+   ========================================================================== */
+
+@keyframes orbFloat {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(32px, -24px, 0) scale(1.07); }
+  100% { transform: translate3d(-20px, 26px, 0) scale(0.95); }
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.38); opacity: 0.55; }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -8px, 0); }
+}
+
+@keyframes shimmerSweep {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes blinkCursor {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translate3d(0, -10px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translate3d(0, 24px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+.page-enter {
+  animation: pageReveal 0.4s var(--ease-spring) both;
+}
+
+@keyframes pageReveal {
+  from { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.992); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+/* Scroll-triggered reveal animations */
+.reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0) scale(0.985);
+  transition:
+    opacity 0.55s var(--ease-liquid),
+    transform 0.55s var(--ease-spring);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Subtle 3D tilt for Liquid Glass cards on desktop pointers */
+@media (hover: hover) and (pointer: fine) {
+  .liquid-glass-interactive {
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+  .liquid-glass-interactive:hover {
+    transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px);
+  }
+}
+
+/* Top Reading / Scroll Progress Hairline */
+.reading-progress-bar {
+  position: fixed;
+  top: 0;
+  inset-inline-start: 0;
+  height: 3px;
+  width: 0%;
+  z-index: 1500;
+  background: linear-gradient(90deg, var(--accent-gold), var(--accent-cyan), var(--accent-gold-bright));
+  background-size: 200% 100%;
+  animation: shimmerSweep 4s ease infinite;
+  box-shadow: 0 0 12px var(--glow-cyan);
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+/* Animated Avatar & Gradient Shine */
+.avatar-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.text-gradient-gold {
+  background-size: 180% 180%;
+  animation: shimmerSweep 7s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

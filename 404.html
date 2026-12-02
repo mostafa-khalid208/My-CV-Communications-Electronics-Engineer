@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MKS.Tech | Eng. Mostafa Khalid Sallam</title>
+  <meta name="theme-color" content="#05070d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cinzel:wght@600;700;800&family=Cinzel+Decorative:wght@700;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script>
+    (function () {
+      var pathname = window.location.pathname || '/';
+      var known = ['/My-CV-Communications-Electronics-Engineer', '/Test'];
+      var base = '/';
+      for (var i = 0; i < known.length; i++) {
+        if (pathname === known[i] || pathname.indexOf(known[i] + '/') === 0) {
+          base = known[i] + '/';
+          break;
+        }
+      }
+      if (base === '/' && window.location.hostname.slice(-10) === '.github.io') {
+        var first = pathname.split('/').filter(Boolean)[0];
+        var topRoutes = { about:1, specializations:1, experience:1, education:1, projects:1, skills:1, training:1, courses:1, certificates:1, contact:1, articles:1, teachings:1, studio:1, admin:1 };
+        if (first && !topRoutes[first] && !/\.[a-z0-9]+$/i.test(first)) {
+          base = '/' + first + '/';
+        }
+      }
+      window.__MKS_BASE__ = base;
+      var css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = base + 'src/styles/main.css';
+      document.head.appendChild(css);
+
+      var man = document.createElement('link');
+      man.rel = 'manifest';
+      man.href = base + 'manifest.webmanifest';
+      document.head.appendChild(man);
+
+      var ico = document.createElement('link');
+      ico.rel = 'icon';
+      ico.type = 'image/png';
+      ico.href = base + 'assets/icons/favicon-64.png';
+      document.head.appendChild(ico);
+    })();
+  </script>
+</head>
+<body>
+  <div id="mks-navbar"></div>
+  <main id="mks-app" class="app-main"></main>
+  <div id="mks-footer"></div>
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      s.type = 'module';
+      s.src = (window.__MKS_BASE__ || '/') + 'src/app.js';
+      document.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

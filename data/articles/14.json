@@ -1,0 +1,25 @@
+{
+  "id": 14,
+  "category": "astronomy_space",
+  "image": "https://images.unsplash.com/photo-1655464205726-b337f82ec270?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8UGhhc2VzJTIwb2YlMjB0aGUlMjBtb29ufGVufDB8fDB8fHww",
+  "link": "#",
+  "tags": [
+    "#MoonPhases",
+    "#LightTravel",
+    "#Astronomy",
+    "#SpaceDistance"
+  ],
+  "date": "2023-01-31",
+  "title": {
+    "en": "Moon Phases and Light-Year Distances",
+    "ar": "أطوار القمر ومسافات السنة الضوئية"
+  },
+  "summary": {
+    "en": "Explaining how moon phases form and understanding light-minute, light-hour, and light-year as units of space distance.",
+    "ar": "شرح كيفية تشكل أطوار القمر وفهم الدقيقة الضوئية والساعة الضوئية والسنة الضوئية كوحدات لقياس المسافات في الفضاء."
+  },
+  "content": {
+    "en": "<p>The phases of the Moon 🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 🌑 are formed due to the angles at which sunlight reflects off the Moon while it orbits the Earth. The distance between Earth and the Sun is ~149.6 million km, which corresponds to about 8.3 light-minutes.</p><p>To give a sense of scale, you could fit ~11,740 Earth-sized planets along that distance!</p><h3>Light as a Distance Unit</h3><p>Minutes and years of light are units for measuring <strong>distance</strong> in space, not time. Light travels at 300,000 km/s.</p><ul><li>Light-minute: 300,000 km/s × 60 s = 18 million km</li><li>Light-hour: 18 million km × 60 = 1.09 billion km</li><li>Light-day: 1.09 billion km × 24 = 25.92 billion km</li><li>Light-year: 25.92 billion km × 365 ≈ 9.4608 trillion km</li></ul><p>This helps us express vast distances easily. For example, instead of saying a distant star is 94.608 trillion km away, we simply say it is 10 light-years away.</p><p>🔴 المصدر: <a href='https://www.facebook.com/watch/?ref=saved&v=578336267163999'>فيسبوك</a></p><p>🎥 الفيديو المباشر:</p><iframe src='https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2FMostafa.Khalid208%2Fvideos%2F578336267163999%2F&show_text=false&width=476&t=0' width='476' height='476' style='border:none;overflow:hidden' scrolling='no' frameborder='0' allowfullscreen='true' allow='autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share'></iframe>",
+    "ar": "<p>أطوار القمر 🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 🌑 تتشكل نتيجة زوايا انعكاس ضوء الشمس على القمر أثناء دورانه حول الأرض. المسافة بين الأرض والشمس ~149.6 مليون كيلومتر، أي حوالي 8.3 دقيقة ضوئية.</p><p>لتوضيح الحجم، يمكن وضع حوالي 11,740 كوكب بحجم الأرض على طول هذه المسافة!</p><h3>الضوء كوحدة لقياس المسافة</h3><p>الدقائق الضوئية والسنوات الضوئية تستخدم كوحدات <strong>للمسافة</strong> في الفضاء، وليست وحدة للزمن. سرعة الضوء 300,000 كم/ثانية.</p><ul><li>الدقيقة الضوئية: 300,000 كم × 60 ثانية = 18 مليون كم</li><li>الساعة الضوئية: 18 مليون × 60 = 1.09 مليار كم</li><li>اليوم الضوئي: 1.09 مليار × 24 = 25.92 مليار كم</li><li>السنة الضوئية: 25.92 مليار × 365 ≈ 9.4608 تريليون كم</li></ul><p>وهذا يسهل التعبير عن المسافات الكبيرة في الفضاء. على سبيل المثال، بدلاً من قول أن نجم بعيد على بعد 94.608 تريليون كم، نقول ببساطة إنه على بعد 10 سنوات ضوئية.</p><p>🔴 المصدر: <a href='https://www.facebook.com/watch/?ref=saved&v=578336267163999'>فيسبوك</a></p><p>🎥 الفيديو المباشر:</p><iframe src='https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2FMostafa.Khalid208%2Fvideos%2F578336267163999%2F&show_text=false&width=476&t=0' width='476' height='476' style='border:none;overflow:hidden' scrolling='no' frameborder='0' allowfullscreen='true' allow='autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share'></iframe>"
+  }
+}

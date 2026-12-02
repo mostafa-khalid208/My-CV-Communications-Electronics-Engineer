@@ -1,0 +1,32 @@
+{
+  "id": 86,
+  "category": "technology",
+  "image": "https://i.postimg.cc/ZqsbyQSF/501306931_2594801487518262_9118484551909882948_n.jpg",
+  "link": "#",
+  "date": "2025-03-25",
+  "tags": [
+    "#أخبار",
+    "#الأمن_السيبراني",
+    "#البيت_الأبيض",
+    "#Signal",
+    "#التكنولوجيا",
+    "#أمن_المعلومات",
+    "#CyberSecurity",
+    "#WhiteHouse",
+    "#TechNews",
+    "#Hacking",
+    "#إيكاد"
+  ],
+  "title": {
+    "ar": "أكبر فضيحة أمنية: صحفي أمريكي يقتحم اجتماع سري للبيت الأبيض على Signal بالصدفة!",
+    "en": "Major Security Scandal: American Journalist Accidentally Joins Secret White House Meeting on Signal!"
+  },
+  "summary": {
+    "ar": "يتناول المقال واقعة دخول رئيس تحرير 'The Atlantic' جيفري جولدبرج لمجموعة دردشة سرية على تطبيق Signal تضم كبار المسؤولين الأمريكيين، حيث اطلع على خطط عسكرية لضرب الحوثيين نتيجة خطأ بشري في إضافة رقمه.",
+    "en": "The article details an incident where 'The Atlantic' editor-in-chief Jeffrey Goldberg accidentally joined a secret Signal chat group with top US officials, accessing military plans against the Houthis due to a human error in adding his number."
+  },
+  "content": {
+    "ar": "<h3>أكبر فضيحة أمنية: صحفي أمريكي يقتحم اجتماع سري للبيت الأبيض على Signal بالصدفة!</h3><p>في واقعة أغرب من الخيال، جيفري جولدبرج، رئيس تحرير The Atlantic، لقى نفسه فجأة جوه جروب دردشة سري على Signal، مع كبار المسؤولين في الإدارة الأمريكية! الجروب كان فيه وزير الدفاع، مستشار الأمن القومي، ووزير الخارجية، وكانوا بيتكلموا عن خطط عسكرية لضرب الحوثيين في اليمن… وكل ده قدام صحفي بدون ما حد ياخد باله!</p><h3>إزاي الصحفي دخل الجروب؟</h3><p>الموضوع مش اختراق ولا تجسس، لكن بسبب \"غلطة بشرية\"، حد غلط وضاف رقم جولدبرج للجروب!</p><ul><li>يوم 11 مارس، جولدبرج استلم طلب اتصال على Signal من شخص اسمه “مايكل والتز”، وافتكر إنه مستشار الأمن القومي للرئيس السابق ترامب. رغم إنه كان شاكك، وافق على الطلب.</li><li>بعد يومين، اتضاف لجروب اسمه \"مجموعة الحوثيين الصغيرة\"، وأول رسالة كانت: “الفريق – تشكيل مجموعة للتنسيق بشأن الحوثيين خلال الـ 72 ساعة الجاية.”</li><li>الجروب كان فيه 18 مسؤول بارز، منهم شخصيات في مجلس الأمن القومي ومستشارين لترامب.</li><li>في 15 مارس، جولدبرج شاف رسالة بتطلب تفاصيل عملياتية لضربات اليمن!</li></ul><h3>كارثة أمنية بتهدد الأرواح</h3><ul><li>الساعة 13:45، جولدبرج كان مستني يشوف الأخبار، وبعد 10 دقايق بس، تقارير على منصة X أكدت انفجارات في اليمن!</li><li>بعد خروجه، تواصل مع بعض المسؤولين، وأخيرًا المتحدث باسم مجلس الأمن القومي، برايان هيوز، اعترف بوجود الجروب وقال إن \"رقم غير مقصود تمت إضافته\".</li></ul><p>محامين في الأمن القومي أكدوا إن مناقشة عمليات عسكرية سرية على Signal ممكن يكون انتهاك لقانون التجسس الأمريكي! القانون بيشترط إن المحادثات دي تتم في منشآت أمنية معزولة (SCIF) أو باستخدام أجهزة مشفرة، مش على تطبيق دردشة!</p><h3>درس قاسي في الأمن السيبراني</h3><ul><li>الفضيحة دي بتكشف خطورة الإهمال البشري في عالم السياسة والأمن القومي.</li><li>لما حكومة بحجم أمريكا تقع في غلطة زي دي، يبقى التهديد مش بس من الهاكرز، لكن من الأخطاء البدائية اللي ممكن تكلف ثمن غالي جدًا!</li></ul><br><p>📌 لينك بوست الفيس:</p><a href='https://www.facebook.com/share/p/17fGrVKoGt/' target='_blank' rel='noopener noreferrer'>Facebook</a>",
+    "en": "<h3>Major Security Scandal: American Journalist Accidentally Joins Secret White House Meeting on Signal!</h3><p>In a story stranger than fiction, Jeffrey Goldberg, editor-in-chief of The Atlantic, suddenly found himself in a secret Signal chat group with top US officials! The group included the Secretary of Defense, National Security Advisor, and Secretary of State, discussing military plans to strike the Houthis in Yemen—all in front of a journalist without anyone noticing!</p><h3>How did the journalist enter the group?</h3><p>It wasn't a hack or espionage, but a \"human error\"—someone accidentally added Goldberg's number to the group!</p><ul><li>On March 11, Goldberg received a connection request on Signal from someone named “Michael Waltz.” Despite his doubts, he accepted.</li><li>Two days later, he was added to a group called \"Houthi Small Group.\" The first message was about coordinating on the Houthi situation over the next 72 hours.</li><li>The group contained 18 prominent officials, including NSC members and Trump advisors.</li><li>On March 15, Goldberg saw messages containing operational details of strikes in Yemen!</li></ul><h3>A Security Disaster Threatening Lives</h3><ul><li>At 13:45, Goldberg waited for the news, and just 10 minutes later, reports on X confirmed explosions in Yemen!</li><li>After leaving the group, he contacted officials. Brian Hughes, an NSC spokesperson, finally admitted a \"wrong number was inadvertently added.\"</li></ul><p>National security lawyers confirmed that discussing classified military operations on Signal could violate the US Espionage Act, which requires such discussions to occur in secure facilities (SCIF) or via encrypted government devices.</p><h3>A Harsh Lesson in Cybersecurity</h3><ul><li>This scandal reveals the danger of human negligence in politics and national security.</li><li>When a superpower like the US makes such a mistake, the threat isn't just from hackers, but from primitive errors that can carry a very high price!</li></ul><br><p>📌 Facebook Post Link:</p><a href='https://www.facebook.com/share/p/17fGrVKoGt/' target='_blank' rel='noopener noreferrer'>Facebook</a>"
+  }
+}

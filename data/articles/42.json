@@ -1,0 +1,28 @@
+{
+  "id": 42,
+  "category": "telecommunications",
+  "image": "https://i.postimg.cc/3R9vt6NF/501750028-2594239344241143-529335374777922916-n.jpg",
+  "link": "https://www.facebook.com/share/p/17QFYxvaHm/",
+  "tags": [
+    "#IMEI",
+    "#IMSI",
+    "#TMSI",
+    "#Telephony",
+    "#تليفوني",
+    "#Security",
+    "#Network"
+  ],
+  "date": "2025-01-02",
+  "title": {
+    "ar": "تسريب رقم IMEI: العواقب والمخاطر",
+    "en": "IMEI Leakage: Risks and Consequences"
+  },
+  "summary": {
+    "ar": "شرح مخاطر تسريب رقم IMEI، الفرق بين IMEI و IMSI و TMSI، وكيف يمكن استغلال الرقم في التتبع أو الاحتيال، مع أهم النصائح لحماية جهازك.",
+    "en": "An explanation of the risks of leaking your IMEI number, the difference between IMEI, IMSI, and TMSI, how it can be abused for tracking or fraud, and key tips to protect your device."
+  },
+  "content": {
+    "ar": "<p>✨ تسريب رقم IMEI: عواقب ومخاطر</p><p>رقم IMEI زي ما قولنا في البوست اللي فات هو رقم فريد بيحدد كل جهاز موبايل.</p><a href='https://www.facebook.com/100009653074283/posts/2461662417498837/?app=fbl' target='_blank' rel='noopener noreferrer'>المنشور السابق</a><p>⭕ طيب إيه مخاطر تسريب الرقم ده؟</p><p><strong>🔴 التتبع والاختراق</strong></p><p>لو الرقم اتسرب، ممكن يتم محاولة تتبع جهازك، لكن عمليًا الشبكات لا تعتمد بشكل مباشر على IMEI أو IMSI أثناء الاتصال اليومي، بل تستخدم TMSI (Temporary Mobile Subscriber Identity) وهو رقم مؤقت بيتغير باستمرار لحماية المشترك.</p><p>يعني بدل ما الشبكة تناديك باسمك الحقيقي (IMSI)، بتستخدم معرف مؤقت، عشان لو حصل تنصت ماحدش يفهم البيانات.</p><p>مع ذلك، ممكن يتم استغلال رقم IMEI لمحاولات اختراق أو إرسال رسائل ضارة.</p><p><strong>🔴 التزوير والاحتيال</strong></p><p>في بعض الحالات غير القانونية، ممكن يتم تغيير IMEI لجهاز آخر عشان يظهر كأنه جهاز معفي من الجمارك، وده بيصعّب على شركات الاتصالات اكتشاف الأجهزة المهربة.</p><p>ولو الرقم اتسرب، ممكن يُستخدم لتسجيل أجهزة غير قانونية على الشبكة، وده ممكن يورّط صاحب الرقم الأصلي في مشاكل قانونية.</p><p><strong>🔴 حظر الجهاز</strong></p><p>لو حد حصل على رقم IMEI، ممكن يحاول الإبلاغ زورًا إن الجهاز مسروق. لكن الإجراء ده صعب لأن شركات الاتصالات بتطلب علبة الجهاز اللي مكتوب عليها IMEI.</p><p>وهنا تظهر خطورة ضياع علبة الموبايل:</p><ul><li>لو موبايلك اتسرق ومش معاك العلبة، صعب تثبت ملكيتك.</li><li>ولو العلبة وقعت في إيد حد، ممكن يبلغ عن جهازك كأنه جهازه.</li></ul><p><strong>🔴 انتهاك الخصوصية</strong></p><p>رقم IMEI ممكن يُستخدم مع تقنيات أخرى لمحاولة الوصول لمعلومات عن الجهاز أو المستخدم، لكن برضه الموضوع مش سهل زي ما البعض متخيل.</p><p>⭕ إزاي تحمي نفسك؟</p><ul><li>ما تشاركش رقم IMEI مع أي جهة غير موثوقة.</li><li>ما تثبتش تطبيقات مجهولة بتطلب صلاحيات للوصول لبيانات الجهاز.</li><li>لو جهازك ضاع أو اتسرق، بلغ شركة الاتصالات فورًا عشان يتحط في الـ Blacklist ويتمنع من الاتصال بالشبكة.</li></ul><p>📌 آخر نصيحة: راقب جهازك دوريًا، واستخدم برامج حماية موثوقة لحماية بياناتك الشخصية وبيانات جهازك.</p>",
+    "en": "<p>✨ IMEI Leakage: Risks and Consequences</p><p>The IMEI number, as explained in the previous post, is a unique identifier for every mobile device.</p><a href='https://www.facebook.com/100009653074283/posts/2461662417498837/?app=fbl' target='_blank' rel='noopener noreferrer'>Previous Post</a><p>⭕ What are the risks of leaking your IMEI?</p><p><strong>🔴 Tracking and Hacking</strong></p><p>If leaked, attempts could be made to track your device. However, mobile networks do not rely directly on IMEI or IMSI during normal operation. Instead, they use TMSI (Temporary Mobile Subscriber Identity), which changes frequently to protect users.</p><p>This means the network avoids using permanent identifiers openly, reducing interception risks.</p><p>Still, IMEI may be abused in hacking attempts or malicious messaging.</p><p><strong>🔴 Fraud and Forgery</strong></p><p>In illegal scenarios, IMEI numbers can be altered to make another device appear legitimate or customs-exempt, making it harder for operators to detect illegal devices.</p><p>A leaked IMEI could also be used to register illegal devices, potentially causing legal trouble for the original owner.</p><p><strong>🔴 Device Blocking</strong></p><p>If someone obtains your IMEI, they might attempt to falsely report your phone as stolen. This is difficult because operators require the original device box containing the IMEI.</p><p>Losing the box creates risks:</p><ul><li>You may not be able to prove ownership if your phone is stolen.</li><li>If someone finds the box, they could misuse it.</li></ul><p><strong>🔴 Privacy Violation</strong></p><p>IMEI can be combined with other techniques to infer device or user data, though this is not straightforward.</p><p>⭕ How to protect yourself?</p><ul><li>Never share your IMEI with untrusted parties.</li><li>Avoid installing unknown apps requesting device permissions.</li><li>Report stolen or lost devices immediately to block them via blacklist.</li></ul><p>📌 Final advice: regularly check your device and use trusted security software to protect your personal and device data.</p>"
+  }
+}

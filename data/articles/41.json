@@ -1,0 +1,27 @@
+{
+  "id": 41,
+  "category": "telecommunications",
+  "image": "https://i.postimg.cc/fWKKP2pq/500300717_2594237174241360_4164415710373474761_n.jpg",
+  "link": "https://www.facebook.com/share/p/14Se78rWMw1/",
+  "tags": [
+    "#IMEI",
+    "#Mobile",
+    "#Telephony",
+    "#تليفوني",
+    "#NTRA",
+    "#IMSI"
+  ],
+  "date": "2025-01-01",
+  "title": {
+    "ar": "رقم IMEI: كل التفاصيل اللي لازم تعرفها عن رقم موبايلك التعريفي",
+    "en": "IMEI Number: Everything You Need to Know About Your Mobile Identifier"
+  },
+  "summary": {
+    "ar": "شرح مفصل عن رقم IMEI للموبايل، أهميته، تركيبته، كيفية معرفته، ودوره في حماية الجهاز والمتابعة على الشبكة.",
+    "en": "A detailed explanation of the mobile IMEI number, its importance, structure, how to find it, and its role in device protection and network tracking."
+  },
+  "content": {
+    "ar": "<p>✨ رقم IMEI: كل التفاصيل اللي لازم تعرفها عن رقم موبايلك التعريفي</p><p>⭕ يعني إيه رقم IMEI؟</p><p>رقم IMEI (اختصار لـ International Mobile Equipment Identity) هو الهوية الدولية للأجهزة المتنقلة، عبارة عن رقم مميز مكوّن من 15 رقم، الرقم ده زي الرقم القومي لكل موبايل ومينفعش يتكرر.</p><p>الرقم ده خاص بكل موبايل أو جهاز فيه شبكة، والشركة المصنعة بتحطه فيه. ركز في جملة 'تعريفي لكل موبايل' عشان متدخلش ال IMEI مع IMSI (International Mobile Subscriber Identity) وده الهوية الدولية للمشتركين.</p><p>⭕ طيب ليه رقم IMEI مهم؟</p><ul><li>المعرف للجهاز لأنه يحدد جهازك على الشبكة ويساعد شركات الاتصالات في متابعة الأجهزة.</li><li>بيحميك لو موبايلك ضاع أو اتسرق، ممكن تبلغ الشركة لتقفل الجهاز.</li><li>ضمان الجودة ومتابعة المصنعين للتأكد من مطابقة الأجهزة للمواصفات.</li><li>الصيانة والدعم الفني بيكون من خلاله لمعرفة موديل جهازك وتفاصيله.</li></ul><p>⭕ طيب رقم IMEI بيشتغل إزاي؟</p><ul><li>لما تحط شريحة SIM، الموبايل بيبعث رقم IMEI للشبكة لتسجيل الجهاز.</li><li>يمكن حظر الموبايل باستخدام IMEI لو اتسرق (Black List).</li><li>يساعدك تستخدم الموبايل في أي دولة بشرط دعم التردد المحلي.</li></ul><p>⭕ بيتكون من إيه رقم IMEI؟</p><ul><li>أول 8 أرقام تحدد نوع الجهاز والشركة المصنعة (TAC).</li><li>6 أرقام تسلسلية خاصة بالجهاز (Serial Number).</li><li>رقم واحد للتحقق من صحة الرقم (Check Digit).</li></ul><p>⭕ إزاي تعرف رقم IMEI؟</p><ul><li>من إعدادات الموبايل: 'الإعدادات' > 'حول الهاتف'.</li><li>بكود مختصر: *#06#.</li><li>مطبوع غالبًا تحت البطارية أو على ضهر الجهاز أو العلبة.</li></ul><p>⭕ أهمية رقم IMEI:</p><ul><li>حماية الموبايل من السرقة.</li><li>مساعدة الشركات في مراقبة الأجهزة وتحليل أدائها.</li></ul><p>بعد الكلام ده كله، بقيت عارف و متأكد من أهمية ال IMEI الخاص بجهازك، وفي المنشور الجاي هنتكلم عن مخاطر نشر ال IMEI الخاص بجهازك ✍🏻</p><a href='https://www.facebook.com/share/p/14Se78rWMw1/' target='_blank' rel='noopener noreferrer'>Facebook</a>",
+    "en": "<p>✨ IMEI Number: Everything You Need to Know About Your Mobile Identifier</p><p>⭕ What is an IMEI number?</p><p>IMEI (International Mobile Equipment Identity) is a unique 15-digit identifier for mobile devices, similar to a national ID for your phone. It cannot be duplicated.</p><p>This number is assigned by the manufacturer and is unique to each device. Note that IMEI is for the device itself, while IMSI (International Mobile Subscriber Identity) identifies the SIM card subscriber.</p><p>⭕ Why is IMEI important?</p><ul><li>Identifies your device on the network and helps telecom operators track devices.</li><li>Protects your phone if lost or stolen, allowing operators to block it.</li><li>Ensures quality control and compliance with manufacturer specifications.</li><li>Used for maintenance and technical support to identify device model and details.</li></ul><p>⭕ How does IMEI work?</p><ul><li>When you insert a SIM card, the phone sends the IMEI to the network to register the device.</li><li>The device can be blacklisted if stolen.</li><li>Allows use in other countries if the device supports local network frequencies.</li></ul><p>⭕ IMEI structure:</p><ul><li>First 8 digits: Type Allocation Code (TAC) - manufacturer and model.</li><li>Next 6 digits: Serial Number.</li><li>Last digit: Check Digit for verification.</li></ul><p>⭕ How to find your IMEI?</p><ul><li>Settings > About Phone.</li><li>Dial *#06# on your device.</li><li>Printed under battery, on the back of the device, or on the box.</li></ul><p>⭕ IMEI significance:</p><ul><li>Protects against theft.</li><li>Helps operators monitor and analyze device usage.</li></ul><p>Now you understand the importance of your IMEI, and in the next post, we will discuss the risks of sharing it ✍🏻</p><a href='https://www.facebook.com/share/p/14Se78rWMw1/' target='_blank' rel='noopener noreferrer'>Facebook</a>"
+  }
+}

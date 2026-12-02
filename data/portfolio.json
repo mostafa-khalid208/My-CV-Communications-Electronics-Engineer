@@ -1,0 +1,1009 @@
+{
+  "meta": {
+    "brandPrefix": "MKS",
+    "brandSuffix": ".Tech",
+    "siteTitle": "Eng. Mostafa Khalid Sallam | MKS.Tech",
+    "siteTitleAr": "م. مصطفى خالد سلام | MKS.Tech",
+    "siteIconUrl": "",
+    "siteUrl": "https://mostafa-khalid208.github.io/My-CV-Communications-Electronics-Engineer",
+    "repoOwner": "mostafa-khalid208",
+    "repoName": "My-CV-Communications-Electronics-Engineer",
+    "repoBranch": "main",
+    "ogImage": "https://i.postimg.cc/KvHWwG8W/914248218-3129380860726986-6372143162471228216-n.jpg",
+    "copyrightYear": "2026"
+  },
+  "identity": {
+    "nameEn": "Mostafa Khalid Sallam",
+    "nameAr": "مصطفى خالد سلام",
+    "titleEn": "Communications & Electronics Engineer",
+    "titleAr": "مهندس اتصالات وإلكترونيات",
+    "headlineEn": "Bridging RF telecommunications, embedded electronics, AI, and cross-platform software engineering.",
+    "headlineAr": "دمج هندسة الاتصالات والترددات اللاسلكية والأنظمة المدمجة والذكاء الاصطناعي مع تطوير البرمجيات الحديثة.",
+    "introEn": "Communications & Electronics Engineer (GPA: 3.58/4.0), Former Corrective Maintenance Engineer at AFRO Group (Huawei e&EG Project, Jun–Dec 2026), Udemy Instructor, and Flutter & ML Developer.",
+    "introAr": "مهندس اتصالات وإلكترونيات (معدل تراكمي 3.58/4.0)، مهندس صيانة تصحيحية سابقاً بمشروع Huawei e&EG في AFRO Group (يونيو – ديسمبر 2026)، محاضر على Udemy، ومطور تطبيقات Flutter وتعلم آلي.",
+    "avatarUrl": "https://i.postimg.cc/KvHWwG8W/914248218-3129380860726986-6372143162471228216-n.jpg",
+    "coverUrl": "https://i.postimg.cc/FsB68rHx/916666828-3129381680726904-7446979560321909281-n.jpg",
+    "cvUrl": "https://drive.google.com/drive/u/1/folders/1kpppwx5oH_oj1Bh7M9Oz1F-sH6rwQeOk",
+    "availability": {
+      "available": true,
+      "statusEn": "Communications & Electronics Engineer • Open to Work & Udemy Instructor",
+      "statusAr": "مهندس اتصالات وإلكترونيات • متاح لفرص العمل ومحاضر Udemy"
+    },
+    "typingEn": [
+      "Communications and Electronics Engineer (ECE Engineer)",
+      "Jr. Flutter Developer",
+      "Jr. Machine Learning Engineer",
+      "Courses Instructor on Udemy"
+    ],
+    "typingAr": [
+      "مهندس اتصالات وإلكترونيات",
+      "مطور Flutter مبتدئ",
+      "مهندس تعلم آلي مبتدئ",
+      "مدرب كورسات على يوديمي"
+    ],
+    "locationEn": "Egypt",
+    "locationAr": "مصر",
+    "militaryEn": "Military Status: Exempt",
+    "militaryAr": "الحالة العسكرية: معفى",
+    "codeCard": {
+      "filename": "EngineerProfile.ts",
+      "stack": ["Telecom (2G-5G)", "Microwave", "Flutter & Dart", "Python & AI", "CCNA", "ESP32 / IoT"],
+      "gpa": "3.58 / 4.0 (Excellent)"
+    }
+  },
+  "about": {
+    "paragraphsEn": [
+      "🚀 Highly Motivated Communications & Electronics Engineer 🎓 GPA: 3.58/4.0 (Excellent) | 📍 Detail-Oriented & Growth-Focused",
+      "Passionate about bridging the gap between hardware, connectivity, and intelligent software. With a strong academic foundation and diverse technical skills, I am eager to contribute to cutting-edge innovations.",
+      "🛠️ Core Expertise & Technical Skills:",
+      "📡 Telecommunications: Extensive training in mobile technologies (GSM, UMTS, LTE, 5G NR) with hands-on experience in RF planning, drive testing, and post-processing (TEMS Investigation).",
+      "🌐 Networking: CCNA Certified with solid knowledge of switching, routing, wireless principles, and network automation.",
+      "👨‍🏫 Academic Leadership: Experienced assistant teacher specializing in e-learning systems, academic advising, and Education Quality Assurance.",
+      "📲 Mobile Development: Junior Flutter developer proficient in Dart & VS Code for cross-platform apps.",
+      "🤖 IoT & Embedded Systems: Designed smart solutions using ESP32 & Arduino, integrating sensors with Firebase and FlutterFlow interfaces.",
+      "🧠 AI & Machine Learning: Certified in HCIA-AI and ML (Sprints), skilled in applying intelligent systems design.",
+      "💻 Tech Stack: Python 🐍 | C++ ⚙️ | Dart 🎯 | MATLAB/Simulink 📊 | AutoCAD/Revit 🏗️",
+      "🤝 Soft Skills: Problem-Solving, Effective Communication, & Continuous Learning."
+    ],
+    "paragraphsAr": [
+      "🚀 مهندس اتصالات وإلكترونيات شديد الحماس 🎓 المعدل التراكمي: 3.58/4.0 (ممتاز) | 📍 يهتم بالتفاصيل ويركز على النمو",
+      "شغوف بتقليص الفجوة بين الأجهزة والاتصال والبرمجيات الذكية. بفضل أساسياتي الأكاديمية القوية ومهاراتي التقنية المتنوعة، أنا متحمس للمساهمة في الابتكارات المتطورة.",
+      "🛠️ الخبرات الأساسية والمهارات التقنية:",
+      "📡 الاتصالات السلكية واللاسلكية: تدريب مكثف في مجال تقنيات الهواتف المحمولة (GSM، UMTS، LTE، 5G NR) مع خبرة عملية في تخطيط الترددات اللاسلكية واختبار القيادة والمعالجة اللاحقة (تحقيق TEMS).",
+      "🌐 الشبكات: حاصل على شهادة CCNA مع معرفة قوية بالتبديل والتوجيه ومبادئ الشبكات اللاسلكية وأتمتة الشبكات.",
+      "👨‍🏫 القيادة الأكاديمية: مدرس مساعد ذو خبرة متخصص في أنظمة التعلم الإلكتروني، والإرشاد الأكاديمي، وضمان جودة التعليم.",
+      "📲 تطوير تطبيقات الهاتف المحمول: مطور Flutter مبتدئ بارع في Dart و VS Code لتطبيقات متعددة المنصات.",
+      "🤖 إنترنت الأشياء والأنظمة المدمجة: تصميم حلول ذكية باستخدام ESP32 و Arduino، ودمج أجهزة الاستشعار مع واجهات Firebase و FlutterFlow.",
+      "🧠 الذكاء الاصطناعي والتعلم الآلي: حاصل على شهادة HCIA-AI و ML (Sprints)، ماهر في تطبيق تصميم الأنظمة الذكية.",
+      "💻 مجموعة التقنيات: Python 🐍 | C++ ⚙️ | Dart 🎯 | MATLAB/Simulink 📊 | AutoCAD/Revit 🏗️",
+      "🤝 المهارات الشخصية: حل المشكلات، والتواصل الفعال، والتعلم المستمر."
+    ],
+    "pillars": [
+      {
+        "icon": "fas fa-broadcast-tower",
+        "titleEn": "Telecom & RF Engineering",
+        "titleAr": "هندسة الاتصالات والترددات",
+        "textEn": "Field-ready mastery in GSM/UMTS/LTE/5G NR networks, RF planning, microwave transmission (Huawei RTN), and TEMS drive-test analysis.",
+        "textAr": "إتقان ميداني ونظري لشبكات المحمول (2G–5G) وتخطيط الترددات اللاسلكية ووصلات الميكروويف (Huawei RTN) وتحليل قياسات TEMS."
+      },
+      {
+        "icon": "fas fa-microchip",
+        "titleEn": "IoT, Embedded & Hardware",
+        "titleAr": "إنترنت الأشياء والأنظمة المدمجة",
+        "textEn": "Building intelligent sensor-driven hardware systems with ESP32 and Arduino, seamlessly connected to Firebase cloud dashboards.",
+        "textAr": "تصميم أنظمة ذكية متكاملة باستخدام ESP32 و Arduino وربطها بالسحابة وتطبيقات الموبايل لحظياً."
+      },
+      {
+        "icon": "fas fa-code",
+        "titleEn": "Software, Flutter & AI",
+        "titleAr": "البرمجيات وتطبيقات Flutter والذكاء الاصطناعي",
+        "textEn": "Developing cross-platform mobile & PWA experiences (Flutter, Dart, Web) backed by HCIA-AI & Machine Learning problem solving.",
+        "textAr": "تطوير تطبيقات موبايل وويب تقدمية (Flutter, Dart, PWA) مدعومة بمهارات الذكاء الاصطناعي والتعلم الآلي."
+      }
+    ]
+  },
+  "specializations": [
+    {
+      "id": "spec-comm",
+      "icon": "fas fa-broadcast-tower",
+      "titleEn": "Communications",
+      "titleAr": "الاتصالات",
+      "descEn": "GSM, UMTS, LTE, 5G NR, Microwave Transmission & RF Planning",
+      "descAr": "تقنيات 2G/3G/4G/5G NR، وصلات الميكروويف وتخطيط الترددات RF"
+    },
+    {
+      "id": "spec-elec",
+      "icon": "fas fa-microchip",
+      "titleEn": "Electronics",
+      "titleAr": "الإلكترونيات",
+      "descEn": "ESP32, Arduino, Embedded Systems & IoT Architecture",
+      "descAr": "الأنظمة المدمجة، ESP32، Arduino وحلول إنترنت الأشياء IoT"
+    },
+    {
+      "id": "spec-soft",
+      "icon": "fas fa-code",
+      "titleEn": "Software",
+      "titleAr": "البرمجيات",
+      "descEn": "Python, C++, Dart, Flutter & Modern Progressive Web Apps",
+      "descAr": "برمجة Python و C++ و Dart وتطوير تطبيقات Flutter والويب التقدمية"
+    },
+    {
+      "id": "spec-net",
+      "icon": "fas fa-network-wired",
+      "titleEn": "Networks",
+      "titleAr": "الشبكات",
+      "descEn": "CCNA, Routing, Switching, Security & Network Automation",
+      "descAr": "شهادة CCNA، التوجيه والتبديل، أمن الشبكات والأتمتة"
+    },
+    {
+      "id": "spec-ai",
+      "icon": "fas fa-brain",
+      "titleEn": "Artificial Intelligence",
+      "titleAr": "الذكاء الاصطناعي",
+      "descEn": "Machine Learning, Deep Learning, Computer Vision & HCIA-AI",
+      "descAr": "التعلم الآلي والعميق، الرؤية الحاسوبية وشهادة هواوي HCIA-AI"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-afro",
+      "roleEn": "CM Engineer at AFRO Group – Full-time",
+      "roleAr": "مهندس صيانة تصحيحية (CM Engineer) في AFRO Group – دوام كامل",
+      "roleUrl": "https://www.linkedin.com/in/mostafa-khalid208/",
+      "companyEn": "Huawei e&EG Project | Tanta Office, El Gharbia, Egypt (On-site)",
+      "companyAr": "مشروع Huawei e&EG | مكتب طنطا، الغربية، مصر (من مقر الشركة)",
+      "periodEn": "Jun 2026 – Dec 2026",
+      "periodAr": "يونيو 2026 – ديسمبر 2026",
+      "current": false,
+      "bulletsEn": [
+        "Work on the Huawei e&EG project at the Tanta office as a Communications Engineer in Corrective Maintenance (CM).",
+        "Maintenance, troubleshooting, and management of telecom towers, site malfunctions, and microwave transmission systems."
+      ],
+      "bulletsAr": [
+        "العمل في مشروع Huawei e&EG بمكتب طنطا كمهندس اتصالات في الصيانة التصحيحية (Corrective Maintenance).",
+        "إدارة وصيانة أعطال أبراج ومواقع الاتصالات والتعامل الفوري مع أعطال شبكات نقل الميكروويف (Microwave Transmission)."
+      ],
+      "skills": [
+        {
+          "labelEn": "Microwave Transmission",
+          "labelAr": "Microwave Transmission",
+          "url": "https://www.linkedin.com/in/mostafa-khalid208/overlay/2949117688/skill-associations-details/"
+        },
+        {
+          "labelEn": "Fault Management",
+          "labelAr": "Fault Management",
+          "url": "https://www.linkedin.com/in/mostafa-khalid208/overlay/2949117688/skill-associations-details/"
+        }
+      ]
+    },
+    {
+      "id": "exp-udemy",
+      "roleEn": "Course Instructor at Udemy – Remote",
+      "roleAr": "مدرس دورات تدريبية في Udemy - عن بُعد",
+      "roleUrl": "https://www.udemy.com/user/mostafa-khalid-sallam/",
+      "companyEn": "Udemy Online Learning Platform",
+      "companyAr": "منصة Udemy للتعليم الإلكتروني",
+      "periodEn": "Feb 2025 – Present",
+      "periodAr": "فبراير 2025 – حتى الآن",
+      "current": true,
+      "bulletsEn": [
+        "Introduction to Telecommunications: A Beginner's Guide.",
+        "Udemy course for beginners in telecommunications, covering basic to advanced topics."
+      ],
+      "bulletsAr": [
+        "مقدمة في الاتصالات السلكية واللاسلكية: دليل المبتدئين.",
+        "دورة Udemy للمبتدئين في مجال الاتصالات السلكية واللاسلكية، تغطي الموضوعات الأساسية إلى المتقدمة."
+      ],
+      "skills": [
+        {
+          "labelEn": "Course Link",
+          "labelAr": "رابط الدورة",
+          "url": "https://www.udemy.com/course/introduction-to-telecommunications-a-beginners-guide/?referralCode=F62C4C8E618017AF4D3B"
+        }
+      ]
+    },
+    {
+      "id": "exp-sva",
+      "roleEn": "Teaching Assistant",
+      "roleAr": "معيد (مساعد تدريس)",
+      "roleUrl": "https://sva.edu.eg/",
+      "companyEn": "Valley Institute for Engineering & Technology In Obour City (SVA)",
+      "companyAr": "معهد الوادي العالي للهندسة والتكنولوجيا بالعبور (SVA)",
+      "periodEn": "Sept – Dec 2024",
+      "periodAr": "سبتمبر – ديسمبر 2024",
+      "current": false,
+      "bulletsEn": [
+        "Worked as a Teaching Assistant in the Department of Electrical and Communication Engineering for one term.",
+        "Specializing in academic teaching, academic guidance, e-learning, and educational quality assurance."
+      ],
+      "bulletsAr": [
+        "عملت معيدًا في قسم الهندسة الكهربائية والاتصالات لمدة فصل دراسي واحد.",
+        "تخصصت في التدريس الأكاديمي، والتوجيه الأكاديمي، والتعليم الإلكتروني، وضمان الجودة التعليمية."
+      ],
+      "skills": [
+        {
+          "labelEn": "SVA Official Website",
+          "labelAr": "موقع المعهد SVA",
+          "url": "https://sva.edu.eg/"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-sva",
+      "icon": "fas fa-university",
+      "degreeEn": "Bachelor's Degree in Communication and Electronics Engineering",
+      "degreeAr": "بكالوريوس في هندسة الاتصالات والإلكترونيات",
+      "institutionEn": "Valley Institute for Engineering & Technology (SVA)",
+      "institutionAr": "معهد الوادي العالي للهندسة و التكنولوجيا بالعبور (SVA)",
+      "institutionUrl": "https://sva.edu.eg/",
+      "periodEn": "Graduated 2024",
+      "periodAr": "تخرج 2024",
+      "gpaEn": "GPA: 3.58/4.0 (Excellent)",
+      "gpaAr": "المعدل التراكمي (GPA): 3.58/4.0 (امتياز)",
+      "degreeUrl": "https://drive.google.com/file/d/1MFr-KQmtQr2J17H0kYjmXdXix_NB91ue/view?usp=drive_link"
+    }
+  ],
+  "projects": [
+    {
+      "id": "mks-muslim-app",
+      "category": "mobile",
+      "icon": "fas fa-mobile-alt",
+      "typeEn": "Mobile Application",
+      "typeAr": "تطبيق جوال",
+      "titleEn": "MKS Muslim – Comprehensive Islamic Mobile Application",
+      "titleAr": "MKS Muslim – تطبيق إسلامي شامل للهواتف الذكية",
+      "stackEn": "Flutter & Dart | MVVM & BLoC",
+      "stackAr": "فلاتر ودارت | أنماط MVVM و BLoC",
+      "bulletsEn": [
+        "Developed a cross-platform mobile app (Android/iOS) using Flutter/Dart with MVVM and BLoC/Cubit state management patterns.",
+        "Architected a 60-day pre-scheduled notification system, an offline SQLite database, and sensor-based real-time Qibla tracking."
+      ],
+      "bulletsAr": [
+        "تطوير تطبيق جوال متعدد المنصات (Android / iOS) باستخدام Flutter و Dart مع تطبيق أنماط إدارة الحالة MVVM و BLoC/Cubit.",
+        "هندسة نظام إشعارات مجدولة مسبقاً لمدة 60 يوماً، وقاعدة بيانات SQLite محلية للعمل دون اتصال، وتحديد اتجاه القبلة اللحظي المعتمد على المستشعرات."
+      ],
+      "links": [
+        {
+          "labelEn": "MediaFire",
+          "labelAr": "MediaFire",
+          "url": "https://www.mediafire.com/file/rynl1x3uhnwc4p6/MKS_Muslim_1.1.3v.apk/file",
+          "icon": "fas fa-fire"
+        },
+        {
+          "labelEn": "Mega",
+          "labelAr": "Mega",
+          "url": "https://mega.nz/file/hjYzgTLA#s2tC00GYmR-MVRsVail-yYlDQsAcTSIcO_R5j8071eY",
+          "icon": "fas fa-cloud"
+        }
+      ]
+    },
+    {
+      "id": "mks-muslim-web",
+      "category": "web",
+      "icon": "fas fa-globe",
+      "typeEn": "Progressive Web App",
+      "typeAr": "تطبيق ويب تقدمي",
+      "titleEn": "MKS Muslim Web – Responsive Progressive Web Application (PWA)",
+      "titleAr": "MKS Muslim Web – تطبيق ويب تقدمي تفاعلي (PWA)",
+      "stackEn": "PWA | Offline-First & REST APIs",
+      "stackAr": "تطبيق ويب تقدمي | أوفلاين مع واجهات REST API",
+      "bulletsEn": [
+        "Built a high-performance, offline-first PWA with standalone installation using advanced Service Workers and Manifest optimization.",
+        "Integrated REST APIs, responsive glassmorphic UI, a 1,000+ question dynamic quiz engine, and continuous background audio streaming."
+      ],
+      "bulletsAr": [
+        "بناء تطبيق ويب تقدمي (PWA) فائق الأداء يعمل دون اتصال بالإنترنت مع إمكانية التثبيت المباشر باستخدام Service Workers المتقدمة وتحسين ملفات Manifest.",
+        "دمج واجهات برمجة التطبيقات (REST APIs)، وواجهة مستخدم زجاجية عصرية متجاوبة (Glassmorphism)، ومحرك مسابقات واختبارات ديناميكي يضم أكثر من 1000 سؤال، وبث صوتي مستمر في الخلفية."
+      ],
+      "links": [
+        {
+          "labelEn": "Web Link",
+          "labelAr": "رابط الموقع",
+          "url": "https://mostafa-khalid208.github.io/MKS-Muslim-Web/",
+          "icon": "fas fa-external-link-alt"
+        }
+      ]
+    },
+    {
+      "id": "mks-scifi-portfolio",
+      "category": "web",
+      "icon": "fas fa-laptop-code",
+      "typeEn": "Web Application & PWA",
+      "typeAr": "تطبيق ويب و PWA",
+      "titleEn": "MKS Sci-Fi Portfolio – Premium Interactive Web Application & PWA",
+      "titleAr": "MKS Sci-Fi Portfolio – معرض أعمال ويب وتطبيق تقدمي (PWA) بتصميم مستقبلي تفاعلي",
+      "stackEn": "Liquid Glass / ES Modules / PWA / 3D Canvas",
+      "stackAr": "Liquid Glass / ES Modules / PWA / 3D Canvas",
+      "bulletsEn": [
+        "Engineered a bilingual (Arabic/English) futuristic portfolio website with Liquid Glass aesthetics, clean multi-page routing, and automated Open Graph sharing.",
+        "Optimized web rendering speeds, cross-browser performance, and Android-ready PWA architecture up to Android 17."
+      ],
+      "bulletsAr": [
+        "هندسة موقع معرض أعمال مستقبلي ثنائي اللغة (عربي / إنجليزي) بتصميم Liquid Glass، ومسارات صفحات مستقلة بدون امتدادات، ومشاركة ذكية ببطاقات Open Graph.",
+        "تحسين سرعة العرض واستجابة الموقع عبر مختلف المتصفحات مع تطبيق ويب تقدمي متوافق حتى Android 17."
+      ],
+      "links": [
+        {
+          "labelEn": "Web Link",
+          "labelAr": "رابط الموقع",
+          "url": "https://mostafa-khalid208.github.io/My-CV-Communications-Electronics-Engineer/",
+          "icon": "fas fa-external-link-alt"
+        }
+      ]
+    },
+    {
+      "id": "mks-portfolio-app",
+      "category": "mobile",
+      "icon": "fas fa-mobile-alt",
+      "typeEn": "Mobile Showcase",
+      "typeAr": "تطبيق جوال",
+      "titleEn": "MKS Portfolio App – Dedicated Mobile Showcase Application",
+      "titleAr": "MKS Portfolio App – تطبيق جوال مخصص لمعرض الأعمال",
+      "stackEn": "Flutter & Dart | Modular UI",
+      "stackAr": "فلاتر ودارت | واجهة مستخدم معيارية",
+      "bulletsEn": [
+        "Developed a responsive mobile portfolio using Flutter and Dart with modular UI components and optimized memory consumption.",
+        "Integrated seamless transition animations and redirection modules for direct access to GitHub, YouTube, and digital articles."
+      ],
+      "bulletsAr": [
+        "تطوير تطبيق جوال تفاعلي لمعرض الأعمال باستخدام Flutter و Dart مع بناء واجهات مستخدم معيارية واستهلاك مثالي للذاكرة.",
+        "دمج تأثيرات حركية سلسة ووحدات توجيه سريعة للوصول المباشر إلى مستودعات GitHub وقناة YouTube والمقالات الرقمية."
+      ],
+      "links": [
+        {
+          "labelEn": "MediaFire",
+          "labelAr": "MediaFire",
+          "url": "https://www.mediafire.com/file/zxod7jt1mxyhhbr/MKS_Portfolio.apk/file",
+          "icon": "fas fa-fire"
+        },
+        {
+          "labelEn": "Mega",
+          "labelAr": "Mega",
+          "url": "https://mega.nz/file/dmpn3BTL#3gDYXlaJZr_yda8-Xz6fGcISKw0a1Ptvv5qsee3I81Q",
+          "icon": "fas fa-cloud"
+        }
+      ]
+    },
+    {
+      "id": "mz-services",
+      "category": "mobile",
+      "icon": "fas fa-server",
+      "typeEn": "Digital Platform",
+      "typeAr": "منصة رقمية",
+      "titleEn": "MZ Services – Advanced Multi-Service Digital Platform",
+      "titleAr": "MZ Services – منصة رقمية متقدمة متعددة الخدمات",
+      "stackEn": "Full-Service App | REST API",
+      "stackAr": "تطبيق خدمي شامل | واجهات API",
+      "bulletsEn": [
+        "Designed and deployed a scalable service-oriented application with secure API endpoints and continuous data validation.",
+        "Optimized user experience (UX) and system workflows using modular architectures that minimize processing overhead."
+      ],
+      "bulletsAr": [
+        "تصميم ونشر تطبيق خدمي رقمي متقدم قابل للتوسع مع نقاط اتصال API آمنة والتحقق المستمر من صحة البيانات.",
+        "تحسين تجربة المستخدم (UX) وتدفقات العمل في النظام عبر هياكل معمارية معيارية تقلل من وقت المعالجة."
+      ],
+      "links": [
+        {
+          "labelEn": "MediaFire",
+          "labelAr": "MediaFire",
+          "url": "https://www.mediafire.com/file/vh995d8f5s57ix0/MZ_Services.apk/file",
+          "icon": "fas fa-fire"
+        }
+      ]
+    },
+    {
+      "id": "smart-agri-grad",
+      "category": "iot",
+      "icon": "fas fa-graduation-cap",
+      "typeEn": "Graduation Project",
+      "typeAr": "مشروع التخرج",
+      "titleEn": "Smart Technology Applications in Agriculture",
+      "titleAr": "تطبيقات التكنولوجيا الذكية في الزراعة",
+      "stackEn": "Grade: A+ (Excellent Distinction) | IoT & AI",
+      "stackAr": "الدرجة: A+ (امتياز مرتفع) | إنترنت الأشياء والذكاء الاصطناعي",
+      "bulletsEn": [
+        "Developed a smart irrigation system using IoT (ESP32, Arduino) and AI (Firebase, FlutterFlow) to enhance agricultural productivity."
+      ],
+      "bulletsAr": [
+        "تطوير نظام ري ذكي باستخدام إنترنت الأشياء (ESP32, Arduino) والذكاء الاصطناعي (Firebase, FlutterFlow) لتعزيز الإنتاجية الزراعية."
+      ],
+      "links": [
+        {
+          "labelEn": "GitHub Repo",
+          "labelAr": "مستودع GitHub",
+          "url": "https://github.com/mostafa-khalid208/SMART-TECHNOLOGY-APPLICATIONS-IN-AGRICULTURE",
+          "icon": "fab fa-github"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-prog",
+      "icon": "fas fa-code",
+      "titleEn": "Programming",
+      "titleAr": "البرمجة",
+      "items": ["Python", "C++", "Dart"]
+    },
+    {
+      "id": "skill-tools",
+      "icon": "fas fa-tools",
+      "titleEn": "Tools & Tech",
+      "titleAr": "الأدوات والتقنيات",
+      "items": ["VS Code", "Flutter", "FlutterFlow", "ESP32", "Arduino Uno", "Firebase"]
+    },
+    {
+      "id": "skill-telecom",
+      "icon": "fas fa-satellite-dish",
+      "titleEn": "Telecom & Network",
+      "titleAr": "الاتصالات والشبكات",
+      "items": ["CCNA", "Packet Tracer", "TEMS Investigation", "Atoll"]
+    },
+    {
+      "id": "skill-office",
+      "icon": "fas fa-file-alt",
+      "titleEn": "Office Tools",
+      "titleAr": "أدوات مايكروسوفت أوفيس",
+      "items": ["Excel", "Word", "PowerPoint"]
+    }
+  ],
+  "trainings": [
+    {
+      "id": "tr-rf-2026",
+      "icon": "fas fa-broadcast-tower",
+      "providerEn": "Udemy",
+      "providerAr": "يوديمي (Udemy)",
+      "titleEn": "RF planning & Network Design (Sep 2026)",
+      "titleAr": "تخطيط وتصميم شبكات الراديو (RF planning & Network Design) (سبتمبر 2026)",
+      "url": "https://www.udemy.com/certificate/UC-0088cd64-fb84-4c8f-8a8f-e486482fd23b/"
+    },
+    {
+      "id": "tr-mw-2026",
+      "icon": "fas fa-satellite-dish",
+      "providerEn": "Udemy",
+      "providerAr": "يوديمي (Udemy)",
+      "titleEn": "Microwave Transmission (June 2026)",
+      "titleAr": "إرسال الميكروويف (Microwave Transmission) (يونيو 2026)",
+      "url": "https://www.udemy.com/certificate/UC-b41181bd-2424-40b0-a458-c5f986332529/"
+    },
+    {
+      "id": "tr-hcia-ai",
+      "icon": "fas fa-brain",
+      "providerEn": "NTI/Huawei Egyptian Talent Academy (ETA)",
+      "providerAr": "NTI/Huawei",
+      "titleEn": "Artificial Intelligence (AI) (HCIA-AI)",
+      "titleAr": "أكاديمية NTI/Huawei للمواهب المصرية (ETA): الذكاء الاصطناعي (AI) (HCIA-AI)",
+      "url": "https://drive.google.com/file/d/1N3XyRdsflW424ToNiiOry8QSJgx1Iddq/view"
+    },
+    {
+      "id": "tr-creativa",
+      "icon": "fas fa-mobile-alt",
+      "providerEn": "Creativa Innovation Hubs",
+      "providerAr": "مراكز الإبداع والابتكار (Creativa)",
+      "titleEn": "Flutter Camp",
+      "titleAr": "معسكر فلاتر",
+      "url": "https://drive.google.com/file/d/1pyP6hgKeWUrDzYPT8MzxpC1pHQdFWkST/view"
+    },
+    {
+      "id": "tr-ccna",
+      "icon": "fas fa-network-wired",
+      "providerEn": "Telecom Egypt (WE)",
+      "providerAr": "المصرية للاتصالات (WE)",
+      "titleEn": "Cisco Certified Network Associate (CCNA 200-301)",
+      "titleAr": "شهادة شبكة معتمدة من سيسكو (CCNA 200-301)",
+      "url": "https://drive.google.com/file/d/1UwxM08kaNlIenAu-NF6OLeLFkt58a9f0/view"
+    },
+    {
+      "id": "tr-trust",
+      "icon": "fas fa-signal",
+      "providerEn": "Trust Telecom Academy",
+      "providerAr": "أكاديمية تراست للاتصالات",
+      "titleEn": "Mobile package (2G, 3G, 4G, 5G)",
+      "titleAr": "باقة الهاتف المحمول (Mobile package (2G, 3G, 4G, 5G))",
+      "url": "https://drive.google.com/file/d/1_wpWXb9EOZADuj5qC8eqlaxkcFoGNog5/view"
+    },
+    {
+      "id": "tr-syndicate",
+      "icon": "fas fa-bolt",
+      "providerEn": "Gharbia Engineers Syndicate",
+      "providerAr": "نقابة المهندسين بالغربية",
+      "titleEn": "Fundamentals of Electrical and Communications Engineering",
+      "titleAr": "أساسيات هندسة الكهرباء و الاتصالات",
+      "url": "https://drive.google.com/file/d/1rrimcnFc7t5JAYcAwGuLVM7HWERIoQjB/view"
+    },
+    {
+      "id": "tr-robotech",
+      "icon": "fas fa-microchip",
+      "providerEn": "Robotech EG",
+      "providerAr": "Robotech EG",
+      "titleEn": "Fundamentals of Embedded Systems",
+      "titleAr": "أساسيات الأنظمة المدمجة",
+      "url": "https://drive.google.com/file/u/2/d/1A7u9JWa605lTKatqVeOsNFSEqymMuSTZ/view"
+    }
+  ],
+  "coursesDetails": [
+    {
+      "id": "cd-rf",
+      "icon": "fas fa-broadcast-tower",
+      "titleEn": "Udemy – RF planning & Network Design (Sep 2026)",
+      "titleAr": "يوديمي – تخطيط وتصميم شبكات الراديو (RF planning & Network Design) (سبتمبر 2026)",
+      "bulletsEn": [
+        "Covered mobile technology fundamentals and the end-to-end cellular planning process.",
+        "Gained practical skills in coverage and capacity dimensioning, traffic forecasting, and capacity gap analysis.",
+        "Studied propagation models, site capacity calculation, RF frequency planning, and indoor RF planning.",
+        "Analyzed practical RF planning case studies and real-world deployment scenarios."
+      ],
+      "bulletsAr": [
+        "شملت أساسيات تقنيات الهاتف المحمول ومراحل عملية تخطيط الشبكات الخلوية.",
+        "اكتساب مهارات عملية في حساب وتخطيط التغطية والسعة (Coverage & Capacity) وتوقع حركة البيانات (Traffic Forecast).",
+        "دراسة نماذج انتشار الإشارة (Propagation Models)، تخطيط الترددات، والتغطية الداخلية (Indoor RF Planning).",
+        "تحليل دراسات حالة وسيناريوهات تطبيقية واقعية لتخطيط وتصميم الشبكات."
+      ],
+      "certificateUrl": "https://www.udemy.com/certificate/UC-0088cd64-fb84-4c8f-8a8f-e486482fd23b/"
+    },
+    {
+      "id": "cd-mw",
+      "icon": "fas fa-satellite-dish",
+      "titleEn": "Udemy – Microwave Transmission (June 2026)",
+      "titleAr": "يوديمي – إرسال الميكروويف (Microwave Transmission) (يونيو 2026)",
+      "bulletsEn": [
+        "Comprehensive training covering transmission media, Line of Sight (LoS), Snell's Law, and MW frequency bands.",
+        "Studied microwave link components, service types, XPIC overview, and in-depth PDH/SDH systems.",
+        "Mastered microwave link configurations, link design, and network planning methodologies.",
+        "Completed hands-on practical implementation and configuration using Huawei RTN 620 equipment."
+      ],
+      "bulletsAr": [
+        "تدريب شامل شمل وسائط النقل، اشتراطات خط الرؤية المباشر (LoS)، قانون سنل، ونطاقات ترددات الميكروويف.",
+        "دراسة مكونات وصلات الميكروويف، أنواع الخدمات، تقنية XPIC، وأنظمة PDH و SDH بتعمق.",
+        "إتقان إعدادات وتكوينات الوصلات (Configurations)، التصميم الهندسي لوصلات الميكروويف، وتخطيط الشبكات.",
+        "تطبيق عملي وتدريب على إعداد وضبط معدات وشاسي Huawei RTN 620."
+      ],
+      "certificateUrl": "https://www.udemy.com/certificate/UC-b41181bd-2424-40b0-a458-c5f986332529/"
+    },
+    {
+      "id": "cd-nti",
+      "icon": "fas fa-brain",
+      "titleEn": "NTI / Huawei Egyptian Talent Academy (ETA) – 2025",
+      "titleAr": "أكاديمية المواهب المصرية (ETA) – هواوي – 2025",
+      "bulletsEn": [
+        "Course: Artificial Intelligence (AI) – HCIA-AI",
+        "Covered AI foundations, Data Science, and Machine Learning",
+        "Supervised, Unsupervised & Deep Learning (ANN, CNN, NLP, RNN)",
+        "Final Project: Early plant disease detection using Deep Learning"
+      ],
+      "bulletsAr": [
+        "الدورة: الذكاء الاصطناعي (AI) – HCIA-AI",
+        "شملت أساسيات الذكاء الاصطناعي وعلم البيانات والتعلم الآلي",
+        "التعلم الخاضع للإشراف وغير الخاضع والتعلم العميق (ANN، CNN، NLP، RNN)",
+        "مشروع نهائي: الكشف المبكر عن أمراض النباتات باستخدام التعلم العميق"
+      ],
+      "certificateUrl": "https://drive.google.com/file/d/1N3XyRdsflW424ToNiiOry8QSJgx1Iddq/view"
+    },
+    {
+      "id": "cd-creativa",
+      "icon": "fas fa-mobile-alt",
+      "titleEn": "Creativa Innovation Hubs – Flutter Camp (2025)",
+      "titleAr": "مراكز إبداع – معسكر Flutter (2025)",
+      "bulletsEn": [
+        "Location: Creativa Innovation Hubs – Egypt",
+        "Dart & Flutter fundamentals, OOP, API Integration",
+        "State Management using Cubit & BLoC",
+        "Apps: BMI, ToDo, News, Islamic, Calculator",
+        "Reached intermediate level in mobile app development"
+      ],
+      "bulletsAr": [
+        "المكان: مراكز إبداع – مصر",
+        "أساسيات Dart و Flutter والبرمجة الكائنية ودمج API",
+        "إدارة الحالة باستخدام Cubit و BLoC",
+        "تطوير تطبيقات: BMI، ToDo، News، Islamic، Calculator",
+        "الوصول إلى مستوى متوسط في تطوير تطبيقات الموبايل"
+      ],
+      "certificateUrl": "https://drive.google.com/file/d/1pyP6hgKeWUrDzYPT8MzxpC1pHQdFWkST/view"
+    },
+    {
+      "id": "cd-we",
+      "icon": "fas fa-network-wired",
+      "titleEn": "Telecom Egypt (WE) – CCNA 200-301 (2023)",
+      "titleAr": "المصرية للاتصالات (WE) – CCNA (2023)",
+      "bulletsEn": [
+        "Location: Telecom Egypt (WE)",
+        "Introduction to Networks",
+        "Switching, Routing & Wireless Essentials",
+        "Enterprise Networking, Security & Automation"
+      ],
+      "bulletsAr": [
+        "المكان: الشركة المصرية للاتصالات (WE)",
+        "مقدمة في الشبكات",
+        "التبديل والتوجيه والشبكات اللاسلكية",
+        "أمن الشبكات والأتمتة المؤسسية"
+      ],
+      "certificateUrl": "https://drive.google.com/file/d/1UwxM08kaNlIenAu-NF6OLeLFkt58a9f0/view"
+    },
+    {
+      "id": "cd-trust",
+      "icon": "fas fa-signal",
+      "titleEn": "Trust Telecom Academy – Mobile Package (2023)",
+      "titleAr": "أكاديمية Trust للاتصالات – باقة الموبايل (2023)",
+      "bulletsEn": [
+        "2G, 3G, 4G, 5G Mobile Technologies",
+        "LTE, LTE-A, LTE-A Pro",
+        "Drive Test & Post Processing",
+        "RF Planning for 4G & 5G",
+        "Instructor: Eng. Waleed Elsafoury"
+      ],
+      "bulletsAr": [
+        "تقنيات شبكات المحمول 2G و3G و4G و5G",
+        "LTE و LTE-A و LTE-A Pro",
+        "اختبارات القيادة ومعالجة البيانات",
+        "تخطيط الشبكات RF للجيل الرابع والخامس",
+        "المحاضر: المهندس وليد الصافوري"
+      ],
+      "certificateUrl": "https://drive.google.com/file/d/1_wpWXb9EOZADuj5qC8eqlaxkcFoGNog5/view"
+    },
+    {
+      "id": "cd-syndicate",
+      "icon": "fas fa-bolt",
+      "titleEn": "Gharbia Engineers Syndicate – Electrical Engineering Basics (2022)",
+      "titleAr": "نقابة المهندسين بالغربية – أساسيات الهندسة الكهربائية (2022)",
+      "bulletsEn": [
+        "Electrical Protection",
+        "Distribution Network Automation",
+        "Power Systems Fundamentals",
+        "Communications Fundamentals"
+      ],
+      "bulletsAr": [
+        "الحماية الكهربائية",
+        "أتمتة شبكات التوزيع",
+        "أساسيات أنظمة القدرة الكهربائية",
+        "أساسيات الاتصالات"
+      ],
+      "certificateUrl": "https://drive.google.com/file/d/1rrimcnFc7t5JAYcAwGuLVM7HWERIoQjB/view"
+    },
+    {
+      "id": "cd-extra",
+      "icon": "fas fa-book-open",
+      "titleEn": "Additional Technical & Programming Courses",
+      "titleAr": "دورات فنية وبرمجية إضافية",
+      "bulletsEn": [
+        "RF planning & Network Design – Udemy (Sep 2026)",
+        "Microwave Transmission – Udemy (June 2026)",
+        "Dart, Flutter & AI – Udemy / Sprints (2024–2025)",
+        "Telecom Basics – Udemy (2023)",
+        "Analog IC Design – Mahara Tech (2022)",
+        "Revit (MEP) – Udemy (2022)",
+        "Solar Energy using AutoCAD & PVsyst – Udemy (2022)",
+        "Electrical Distribution – Udemy (2022)",
+        "Embedded Systems – Robotech EG (2021)",
+        "English Levels (Edraak – 2021 / Creative Group – 2019)"
+      ],
+      "bulletsAr": [
+        "تخطيط وتصميم شبكات الراديو (RF planning & Network Design) – يوديمي (سبتمبر 2026)",
+        "إرسال الميكروويف (Microwave Transmission) – يوديمي (يونيو 2026)",
+        "Dart و Flutter والذكاء الاصطناعي – Udemy / Sprints (2024–2025)",
+        "أساسيات الاتصالات – Udemy (2023)",
+        "تصميم الدوائر المتكاملة التناظرية – Mahara Tech (2022)",
+        "Revit MEP – Udemy (2022)",
+        "الطاقة الشمسية باستخدام AutoCAD و PVsyst – Udemy (2022)",
+        "التوزيع الكهربائي – Udemy (2022)",
+        "الأنظمة المدمجة – Robotech EG (2021)",
+        "دورات اللغة الإنجليزية (إدراك – 2021 / Creative Group – 2019)"
+      ],
+      "certificateUrl": ""
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-rf-2026",
+      "icon": "fas fa-broadcast-tower",
+      "titleEn": "RF planning & Network Design",
+      "titleAr": "تخطيط وتصميم شبكات الراديو (RF planning & Network Design)",
+      "issuerEn": "Udemy",
+      "issuerAr": "يوديمي (Udemy)",
+      "dateEn": "Sep 2026",
+      "dateAr": "سبتمبر 2026",
+      "url": "https://www.udemy.com/certificate/UC-0088cd64-fb84-4c8f-8a8f-e486482fd23b/"
+    },
+    {
+      "id": "cert-mw-2026",
+      "icon": "fas fa-satellite-dish",
+      "titleEn": "Microwave Transmission",
+      "titleAr": "إرسال الميكروويف (Microwave Transmission)",
+      "issuerEn": "Udemy",
+      "issuerAr": "يوديمي (Udemy)",
+      "dateEn": "June 2026",
+      "dateAr": "يونيو 2026",
+      "url": "https://www.udemy.com/certificate/UC-b41181bd-2424-40b0-a458-c5f986332529/"
+    },
+    {
+      "id": "cert-hcia-ai",
+      "icon": "fas fa-certificate",
+      "titleEn": "Artificial Intelligence (HCIA-AI)",
+      "titleAr": "الذكاء الاصطناعي (HCIA-AI)",
+      "issuerEn": "NTI / Huawei Egyptian Talent Academy",
+      "issuerAr": "NTI / أكاديمية هواوي للمواهب المصرية",
+      "dateEn": "2025",
+      "dateAr": "2025",
+      "url": "https://drive.google.com/file/d/1N3XyRdsflW424ToNiiOry8QSJgx1Iddq/view"
+    },
+    {
+      "id": "cert-flutter",
+      "icon": "fas fa-certificate",
+      "titleEn": "Flutter Camp",
+      "titleAr": "معسكر Flutter",
+      "issuerEn": "Creativa Innovation Hubs",
+      "issuerAr": "مراكز الإبداع (Creativa)",
+      "dateEn": "2025",
+      "dateAr": "2025",
+      "url": "https://drive.google.com/file/d/1pyP6hgKeWUrDzYPT8MzxpC1pHQdFWkST/view"
+    },
+    {
+      "id": "cert-honor-1st",
+      "icon": "fas fa-medal",
+      "titleEn": "Certificate of Honor – 1st Place",
+      "titleAr": "شهادة تكريم – المركز الأول",
+      "issuerEn": "Communications & Electronics Engineering (SVA)",
+      "issuerAr": "هندسة الاتصالات والإلكترونيات (SVA)",
+      "dateEn": "2024",
+      "dateAr": "2024",
+      "url": "https://drive.google.com/file/d/1rIGoV_gi1LCeWBuLEclC2f-QxGcViedk/view?usp=drive_link"
+    },
+    {
+      "id": "cert-ccna",
+      "icon": "fas fa-network-wired",
+      "titleEn": "Cisco CCNA (200-301)",
+      "titleAr": "شهادة CCNA (200-301)",
+      "issuerEn": "Telecom Egypt (WE)",
+      "issuerAr": "الشركة المصرية للاتصالات (WE)",
+      "dateEn": "2023",
+      "dateAr": "2023",
+      "url": "https://drive.google.com/file/d/1UwxM08kaNlIenAu-NF6OLeLFkt58a9f0/view"
+    },
+    {
+      "id": "cert-mobile-pkg",
+      "icon": "fas fa-signal",
+      "titleEn": "Mobile Package Training",
+      "titleAr": "شهادة تدريب Mobile Package",
+      "issuerEn": "Trust Telecom Academy",
+      "issuerAr": "أكاديمية Trust للاتصالات",
+      "dateEn": "2023",
+      "dateAr": "2023",
+      "url": "https://drive.google.com/file/d/1_wpWXb9EOZADuj5qC8eqlaxkcFoGNog5/view"
+    },
+    {
+      "id": "cert-honor-3rd",
+      "icon": "fas fa-award",
+      "titleEn": "Certificate of Honor – 3rd Place",
+      "titleAr": "شهادة تكريم – المركز الثالث",
+      "issuerEn": "Electrical Engineering Department (SVA)",
+      "issuerAr": "قسم الهندسة الكهربائية (SVA)",
+      "dateEn": "2022",
+      "dateAr": "2022",
+      "url": "https://drive.google.com/file/d/19l4Pc1FtbySo5GCFcxa-T9q_adMRsmFT/view"
+    },
+    {
+      "id": "cert-covid",
+      "icon": "fas fa-hands-helping",
+      "titleEn": "Certificate of Honor",
+      "titleAr": "شهادة تكريم",
+      "issuerEn": "E-learning Support during COVID-19 Pandemic",
+      "issuerAr": "المساهمة في التعلم الإلكتروني خلال جائحة كوفيد-19",
+      "dateEn": "2020",
+      "dateAr": "2020",
+      "url": "https://drive.google.com/file/d/1zlKThV118BnG0Zp20Q9IeyPy2rT9P8RP/view"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c-email",
+      "labelEn": "Email",
+      "labelAr": "البريد الإلكتروني",
+      "url": "mailto:mostafa.khalid.sallam208@gmail.com",
+      "icon": "fas fa-envelope",
+      "special": false,
+      "value": "mostafa.khalid.sallam208@gmail.com"
+    },
+    {
+      "id": "c-phone",
+      "labelEn": "Phone",
+      "labelAr": "الهاتف",
+      "url": "tel:+201060770591",
+      "icon": "fas fa-phone",
+      "special": false,
+      "value": "+201060770591"
+    },
+    {
+      "id": "c-linkedin",
+      "labelEn": "LinkedIn",
+      "labelAr": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mostafa-khalid208/",
+      "icon": "fab fa-linkedin",
+      "special": false
+    },
+    {
+      "id": "c-github",
+      "labelEn": "GitHub",
+      "labelAr": "GitHub",
+      "url": "https://github.com/mostafa-khalid208",
+      "icon": "fab fa-github",
+      "special": false
+    },
+    {
+      "id": "c-facebook",
+      "labelEn": "Facebook",
+      "labelAr": "Facebook",
+      "url": "https://www.facebook.com/Mostafa.Khalid208",
+      "icon": "fab fa-facebook",
+      "special": false
+    },
+    {
+      "id": "c-x",
+      "labelEn": "X",
+      "labelAr": "X",
+      "url": "https://x.com/Mostafa_Kh208",
+      "icon": "fab fa-x-twitter",
+      "special": false
+    },
+    {
+      "id": "c-threads",
+      "labelEn": "Threads",
+      "labelAr": "Threads",
+      "url": "https://www.threads.net/@mostafa.khalid208",
+      "icon": "fab fa-threads",
+      "special": false
+    },
+    {
+      "id": "c-bluesky",
+      "labelEn": "BlueSky",
+      "labelAr": "BlueSky",
+      "url": "https://bsky.app/profile/mostafakhalid208.bsky.social",
+      "icon": "fas fa-cloud",
+      "special": false
+    },
+    {
+      "id": "c-telegram",
+      "labelEn": "Telegram",
+      "labelAr": "Telegram",
+      "url": "https://t.me/Mostafa_Khalid208",
+      "icon": "fab fa-telegram",
+      "special": false
+    },
+    {
+      "id": "c-whatsapp",
+      "labelEn": "WhatsApp",
+      "labelAr": "WhatsApp",
+      "url": "https://wa.me/201060770591",
+      "icon": "fab fa-whatsapp",
+      "special": false
+    },
+    {
+      "id": "c-instagram",
+      "labelEn": "Instagram",
+      "labelAr": "Instagram",
+      "url": "https://www.instagram.com/mostafa.khalid208",
+      "icon": "fab fa-instagram",
+      "special": false
+    },
+    {
+      "id": "c-youtube",
+      "labelEn": "YouTube",
+      "labelAr": "YouTube",
+      "url": "https://www.youtube.com/@MostafaKhalid208",
+      "icon": "fab fa-youtube",
+      "special": false
+    },
+    {
+      "id": "c-udemy",
+      "labelEn": "Udemy",
+      "labelAr": "Udemy",
+      "url": "https://www.udemy.com/user/mostafa-khalid-sallam/",
+      "icon": "fas fa-laptop-code",
+      "special": false
+    },
+    {
+      "id": "c-coursera",
+      "labelEn": "Coursera",
+      "labelAr": "Coursera",
+      "url": "https://www.coursera.org/learner/mostafa-khalid-208",
+      "icon": "fas fa-graduation-cap",
+      "special": false
+    },
+    {
+      "id": "c-mostaql",
+      "labelEn": "Mostaql",
+      "labelAr": "مستقل",
+      "url": "https://mostaql.com/u/Mostafa_Khalid8",
+      "icon": "fas fa-briefcase",
+      "special": false
+    },
+    {
+      "id": "c-khamsat",
+      "labelEn": "Khamsat",
+      "labelAr": "خمسات",
+      "url": "https://khamsat.com/user/mostafa_khalid208",
+      "icon": "fas fa-shopping-cart",
+      "special": false
+    },
+    {
+      "id": "c-gulftalent",
+      "labelEn": "GulfTalent",
+      "labelAr": "GulfTalent",
+      "url": "https://www.gulftalent.com/people/mostafa-khalid-11489644",
+      "icon": "fas fa-building",
+      "special": false
+    },
+    {
+      "id": "c-indeed",
+      "labelEn": "Indeed",
+      "labelAr": "Indeed",
+      "url": "https://profile.indeed.com/p/mostafak-3pv5pr9",
+      "icon": "fas fa-search",
+      "special": false
+    },
+    {
+      "id": "c-mks-wa",
+      "labelEn": "MKS Tech WhatsApp",
+      "labelAr": "قناة MKS Tech واتساب",
+      "url": "https://whatsapp.com/channel/0029Vb6rrXf1dAw7QoVmse2R",
+      "icon": "fab fa-whatsapp",
+      "special": false
+    },
+    {
+      "id": "c-portfolio-web",
+      "labelEn": "Eng. Mostafa Khalid Sallam",
+      "labelAr": "م. مصطفى خالد سلام (الموقع)",
+      "url": "https://mostafa-khalid208.github.io/My-CV-Communications-Electronics-Engineer/",
+      "icon": "fas fa-globe",
+      "special": true
+    },
+    {
+      "id": "c-mz-services",
+      "labelEn": "MZ Services",
+      "labelAr": "MZ Services",
+      "url": "https://www.mediafire.com/file/vh995d8f5s57ix0/MZ_Services.apk/file",
+      "icon": "fas fa-fire",
+      "special": true
+    },
+    {
+      "id": "c-mks-port-mf",
+      "labelEn": "MKS Portfolio (MediaFire)",
+      "labelAr": "MKS Portfolio (MediaFire)",
+      "url": "https://www.mediafire.com/file/zxod7jt1mxyhhbr/MKS_Portfolio.apk/file",
+      "icon": "fas fa-fire",
+      "special": true
+    },
+    {
+      "id": "c-mks-port-mega",
+      "labelEn": "MKS Portfolio (Mega)",
+      "labelAr": "MKS Portfolio (Mega)",
+      "url": "https://mega.nz/file/dmpn3BTL#3gDYXlaJZr_yda8-Xz6fGcISKw0a1Ptvv5qsee3I81Q",
+      "icon": "fas fa-cloud",
+      "special": true
+    },
+    {
+      "id": "c-mks-muslim-web",
+      "labelEn": "MKS Muslim Web",
+      "labelAr": "MKS Muslim Web",
+      "url": "https://mostafa-khalid208.github.io/MKS-Muslim-Web/",
+      "icon": "fas fa-globe",
+      "special": true
+    },
+    {
+      "id": "c-mks-muslim-mf",
+      "labelEn": "MKS Muslim v1.1.3 (MediaFire)",
+      "labelAr": "MKS Muslim v1.1.3 (MediaFire)",
+      "url": "https://www.mediafire.com/file/rynl1x3uhnwc4p6/MKS_Muslim_1.1.3v.apk/file",
+      "icon": "fas fa-fire",
+      "special": true
+    },
+    {
+      "id": "c-mks-muslim-mega",
+      "labelEn": "MKS Muslim v1.1.3 (Mega)",
+      "labelAr": "MKS Muslim v1.1.3 (Mega)",
+      "url": "https://mega.nz/file/hjYzgTLA#s2tC00GYmR-MVRsVail-yYlDQsAcTSIcO_R5j8071eY",
+      "icon": "fas fa-cloud",
+      "special": true
+    }
+  ]
+}

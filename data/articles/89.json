@@ -1,0 +1,31 @@
+{
+  "id": 89,
+  "category": "cyber_security",
+  "image": "https://i.postimg.cc/sXk43yTG/500655543_2594799690851775_2313443471493309837_n.jpg",
+  "link": "#",
+  "date": "2025-03-27",
+  "tags": [
+    "#تجسس",
+    "#Graphite",
+    "#واتساب",
+    "#اختراق",
+    "#الأمن_السيبراني",
+    "#Paragon",
+    "#إسرائيل",
+    "#Spyware",
+    "#CyberSecurity",
+    "#DataPrivacy"
+  ],
+  "title": {
+    "ar": "برمجية \"Graphite\" الخبيثة: سلاح تجسس جديد يهدد العالم",
+    "en": "The \"Graphite\" Malware: A New Spyware Weapon Threatening the World"
+  },
+  "summary": {
+    "ar": "يتناول المقال اكتشاف برمجية التجسس الإسرائيلية 'Graphite' التي طورتها شركة Paragon، موضحاً كيفية اختراقها للهواتف عبر ملفات PDF في مجموعات واتساب، واستهدافها للصحفيين والنشطاء عالمياً.",
+    "en": "The article discusses the discovery of the Israeli spyware 'Graphite' developed by Paragon, explaining how it infects phones via PDF files in WhatsApp groups and its targeting of journalists and activists globally."
+  },
+  "content": {
+    "ar": "<h3>برمجية \"Graphite\" الخبيثة: سلاح تجسس جديد يهدد العالم</h3><p>في 31 يناير 2025، \"واتساب\" بعتت تحذير لـ 90 شخص في أكتر من 24 دولة، بينهم صحفيين ونشطاء حقوقيين، إن أجهزتهم اتعرضت للاختراق ببرمجية تجسس متطورة اسمها \"Graphite\".</p><p>البرمجية دي مش فيروس عادي، دي أداة تجسس من تطوير شركة \"Paragon\" الإسرائيلية، واللي وراها شخصيات استخباراتية كبيرة زي إيهود باراك (رئيس وزراء الكيان السابق) وإيهود شناورسن (القائد السابق لوحدة 8200 الاستخباراتية).</p><h3>إزاي \"Graphite\" بتخترق الأجهزة؟</h3><p>الموضوع مرعب بصراحة! مش لازم حتى تفتح لينك مشبوه، كل اللي مطلوب هو إضافتك في مجموعة على \"واتساب\"، وبعدها حد يبعت ملف PDF للمجموعة. مجرد إن التطبيق يحاول يعاين الملف تلقائيًا، البرمجية بتشتغل فورًا، ومن اللحظة دي، بياناتك كلها في إيد المخترقين: الرسائل، الصور، الفيديوهات، وحتى المكالمات المسجلة!</p><p>الأخطر من كده إن \"Graphite\" بتخترق أي جهاز سواء Android أو iPhone، وده معناه إن الثغرة مش في النظام، بل في \"واتساب\" نفسه.</p><h3>شركة \"Paragon\": شركة أمنية ولا أداة تجسس؟</h3><p>شركة \"Paragon\" بتقدم نفسها كشركة أمنية، لكنها في الحقيقة امتداد لوحدة 8200 الاستخباراتية الإسرائيلية. استهداف الصحفيين والنشطاء بدل المجرمين والإرهابيين بيكشف الهدف الحقيقي للشركة: مراقبة أي صوت معارض للكيان الصهيوني.</p><h3>تهديد \"Graphite\" vs \"Pegasus\": نسخة أخطر</h3><p>تهديد \"Pegasus\" كان بيخترق الأجهزة عن طريق مكالمة \"واتساب\"، لكن \"Graphite\" مش محتاج غير إنك تكون في مجموعة ويتبعت لك ملف PDF. الأسلوب ده أذكى وأخطر، لأنه بيشتغل في صمت من غير ما تحس بأي حاجة غريبة على جهازك.</p><h3>إزاي تحمي نفسك؟</h3><ul><li><b>حدّث \"واتساب\" باستمرار</b> عشان تقفل أي ثغرات جديدة.</li><li><b>متدخلش مجموعات مجهولة المصدر</b> ومتقبلش ملفات من ناس مش موثوق فيهم.</li><li><b>استخدم برامج حماية قوية</b> عشان تكشف أي نشاط مش طبيعي على موبايلك.</li></ul><h3>الخلاصة: هل إحنا تحت المراقبة؟</h3><p>\"Graphite\" مش مجرد برمجية، دي سلاح سيبراني بيكشف أطماع إسرائيل في السيطرة على المعلومات عالميًا. طول ما الشركات دي شغالة بحرية، أي حد فينا ممكن يكون الضحية الجاية.</p><br><p>📌 لينك بوست الفيس:</p><a href='#' target='_blank' rel='noopener noreferrer'>Facebook</a>",
+    "en": "<h3>The \"Graphite\" Malware: A New Spyware Weapon Threatening the World</h3><p>On January 31, 2025, WhatsApp warned 90 people across 24 countries that their devices were compromised by advanced spyware called \"Graphite.\"</p><p>Developed by the Israeli company \"Paragon,\" this tool is led by former intelligence figures, including Ehud Barak and former Unit 8200 commander Ehud Schneorson.</p><h3>How does \"Graphite\" infect devices?</h3><p>The method is terrifying: you don't even need to click a link. Simply being added to a WhatsApp group where a PDF is sent can trigger the infection. As the app attempts to auto-preview the file, the malware activates, granting hackers access to messages, photos, and calls.</p><p>Crucially, it affects both Android and iPhone, suggesting the vulnerability lies within WhatsApp itself rather than the operating system.</p><h3>Paragon: Security Firm or Surveillance Tool?</h3><p>While Paragon markets itself as a security firm, it acts as an extension of Israeli intelligence. Targeting activists and journalists reveals its true purpose: monitoring opposition to the Zionist entity.</p><h3>Graphite vs. Pegasus</h3><p>While Pegasus relied on WhatsApp calls to infect devices, Graphite only requires a PDF within a group chat. This silent, passive method is much harder to detect.</p><h3>How to protect yourself?</h3><ul><li><b>Update WhatsApp regularly</b> to patch vulnerabilities.</li><li><b>Avoid unknown groups</b> and do not accept files from untrusted sources.</li><li><b>Use robust security software</b> to monitor for unusual activity.</li></ul><h3>Conclusion</h3><p>Graphite is a cyber-weapon showcasing the global reach of information control. As long as such firms operate freely, anyone using a smartphone remains a potential target.</p><br><p>📌 Facebook Post Link:</p><a href='#' target='_blank' rel='noopener noreferrer'>Facebook</a>"
+  }
+}

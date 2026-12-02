@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /studio
+Disallow: /studio/
+Disallow: /admin
+Sitemap: https://mostafa-khalid208.github.io/My-CV-Communications-Electronics-Engineer/sitemap.xml
